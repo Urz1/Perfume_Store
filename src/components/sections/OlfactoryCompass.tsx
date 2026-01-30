@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 
 const moods = [
   { id: "midnight-library", label: "Midnight Library", description: "Leather-bound pages, aged wood, a whisper of tobacco" },
@@ -143,12 +144,12 @@ export const OlfactoryCompass = () => {
                 ? "Select one more, or continue with your choice"
                 : "Perfect. Let's discover your olfactory map."}
           </p>
-          <button
-            disabled={selectedMoods.length === 0}
-            className={`btn-bloom ${selectedMoods.length === 0 ? "opacity-50 cursor-not-allowed" : ""}`}
+          <Link
+            to="/compass"
+            className={`btn-bloom ${selectedMoods.length === 0 ? "opacity-50 cursor-not-allowed pointer-events-none" : ""}`}
           >
             Map My Preferences
-          </button>
+          </Link>
         </motion.div>
       </div>
     </section>

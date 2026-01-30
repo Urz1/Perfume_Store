@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 
 const ritualSteps = [
   {
@@ -90,9 +91,9 @@ export const SampleRitual = () => {
               transition={{ delay: 0.9, duration: 0.6 }}
               className="mt-12"
             >
-              <button className="btn-gold">
+              <Link to="/ritual" className="btn-gold">
                 Build Your Discovery Set — $60
-              </button>
+              </Link>
               <p className="text-xs text-muted-foreground mt-3">
                 Five 2ml samples, delivered in linen and wax.
               </p>

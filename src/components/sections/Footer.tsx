@@ -1,24 +1,25 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 
 const footerLinks = {
   discover: [
-    { label: "The Atelier", href: "#atelier" },
-    { label: "Olfactory Compass", href: "#compass" },
-    { label: "The Sample Ritual", href: "#ritual" },
-    { label: "Gift Curation", href: "#gift" },
+    { label: "The Atelier", href: "/atelier" },
+    { label: "Olfactory Compass", href: "/compass" },
+    { label: "The Sample Ritual", href: "/ritual" },
+    { label: "Gift Curation", href: "/gift" },
   ],
   philosophy: [
-    { label: "Our Perfumers", href: "#perfumers" },
-    { label: "Refill Program", href: "#refill" },
-    { label: "Scent Care Guide", href: "#care" },
-    { label: "The Journal", href: "#journal" },
+    { label: "Our Perfumers", href: "/perfumers" },
+    { label: "Refill Program", href: "/refill" },
+    { label: "Scent Care Guide", href: "/care" },
+    { label: "The Journal", href: "/library" },
   ],
   support: [
-    { label: "Contact", href: "#contact" },
-    { label: "Shipping", href: "#shipping" },
-    { label: "Returns", href: "#returns" },
-    { label: "Accessibility", href: "#accessibility" },
+    { label: "Contact", href: "/contact" },
+    { label: "Shipping", href: "/shipping" },
+    { label: "Returns", href: "/returns" },
+    { label: "Accessibility", href: "/accessibility" },
   ],
 };
 
@@ -50,15 +51,18 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <motion.h3
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="font-serif text-2xl text-parchment mb-4"
             >
-              <span className="text-gradient-gold">Æther</span>
-              <span className="text-parchment/60 font-light ml-1">& Essence</span>
-            </motion.h3>
+              <Link to="/" className="inline-block">
+                <h3 className="font-serif text-2xl text-parchment mb-4">
+                  <span className="text-gradient-gold">Æther</span>
+                  <span className="text-parchment/60 font-light ml-1">& Essence</span>
+                </h3>
+              </Link>
+            </motion.div>
             
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -102,12 +106,12 @@ export const Footer = () => {
               <ul className="space-y-3">
                 {links.map((link) => (
                   <li key={link.href}>
-                    <a
-                      href={link.href}
+                    <Link
+                      to={link.href}
                       className="font-sans text-sm text-muted-foreground hover:text-parchment transition-colors"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -126,15 +130,15 @@ export const Footer = () => {
             © 2025 Æther & Essence. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <a href="#privacy" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
+            <Link to="/privacy" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
               Privacy
-            </a>
-            <a href="#terms" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
+            </Link>
+            <Link to="/terms" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
               Terms
-            </a>
-            <a href="#cookies" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
+            </Link>
+            <Link to="/cookies" className="text-xs text-muted-foreground hover:text-parchment transition-colors">
               Cookies
-            </a>
+            </Link>
           </div>
         </motion.div>
       </div>
