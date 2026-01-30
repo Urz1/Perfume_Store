@@ -1,12 +1,13 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const navItems = [
-  { label: "The Atelier", href: "#atelier" },
-  { label: "Olfactory Compass", href: "#compass" },
-  { label: "The Library", href: "#library" },
-  { label: "Your Wardrobe", href: "#wardrobe" },
-  { label: "The Ritual", href: "#ritual" },
+  { label: "The Atelier", href: "/atelier" },
+  { label: "Olfactory Compass", href: "/compass" },
+  { label: "The Library", href: "/library" },
+  { label: "Your Wardrobe", href: "/wardrobe" },
+  { label: "The Ritual", href: "/ritual" },
 ];
 
 export const Navigation = () => {
@@ -40,7 +41,7 @@ export const Navigation = () => {
           "Rain on Hot Pavement" — shared by <span className="text-gold">@nocturne.wanderer</span>
         </span>
         <div className="flex items-center gap-6">
-          <button className="nav-link">Account</button>
+          <Link to="/wardrobe" className="nav-link">Account</Link>
         </div>
       </motion.div>
 
@@ -53,19 +54,19 @@ export const Navigation = () => {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="group">
+          <Link to="/" className="group">
             <h1 className="font-serif text-2xl tracking-wide text-parchment">
               <span className="text-gradient-gold">Æther</span>
               <span className="text-parchment/60 font-light ml-1">& Essence</span>
             </h1>
-          </a>
+          </Link>
 
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center gap-10">
             {navItems.map((item) => (
-              <a key={item.href} href={item.href} className="nav-link">
+              <Link key={item.href} to={item.href} className="nav-link">
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -101,18 +102,21 @@ export const Navigation = () => {
           >
             <nav className="h-full flex flex-col items-center justify-center gap-8">
               {navItems.map((item, i) => (
-                <motion.a
+                <motion.div
                   key={item.href}
-                  href={item.href}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}
                   transition={{ delay: i * 0.1 }}
-                  onClick={() => setIsMenuOpen(false)}
-                  className="font-serif text-3xl text-parchment hover:text-gold transition-colors"
                 >
-                  {item.label}
-                </motion.a>
+                  <Link
+                    to={item.href}
+                    onClick={() => setIsMenuOpen(false)}
+                    className="font-serif text-3xl text-parchment hover:text-gold transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                </motion.div>
               ))}
             </nav>
           </motion.div>

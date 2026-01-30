@@ -1,5 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import fragranceNoir from "@/assets/fragrance-noir.jpg";
 import fragranceBlanc from "@/assets/fragrance-blanc.jpg";
 import fragranceOud from "@/assets/fragrance-oud.jpg";
@@ -76,84 +77,86 @@ const FragranceCard = ({
       onMouseLeave={() => onHover(false)}
       className="group relative"
     >
-      <div className="card-atmospheric rounded-sm overflow-hidden">
-        {/* Image Container */}
-        <div className="relative aspect-[3/4] overflow-hidden">
-          <motion.img
-            src={fragrance.image}
-            alt={`${fragrance.name} by ${fragrance.house} - ${fragrance.description}`}
-            className="w-full h-full object-cover"
-            animate={{ scale: isHovered ? 1.05 : 1 }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          />
-          
-          {/* Overlay Gradient */}
-          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent opacity-80" />
-          
-          {/* Content Overlay */}
-          <div className="absolute inset-0 p-6 flex flex-col justify-end">
-            {/* House */}
-            <motion.p 
-              className="text-caption text-gold/80 uppercase mb-2"
-              animate={{ y: isHovered ? -4 : 0 }}
-              transition={{ duration: 0.4 }}
-            >
-              {fragrance.house}
-            </motion.p>
+      <Link to={`/atelier/${fragrance.id}`} className="block">
+        <div className="card-atmospheric rounded-sm overflow-hidden">
+          {/* Image Container */}
+          <div className="relative aspect-[3/4] overflow-hidden">
+            <motion.img
+              src={fragrance.image}
+              alt={`${fragrance.name} by ${fragrance.house} - ${fragrance.description}`}
+              className="w-full h-full object-cover"
+              animate={{ scale: isHovered ? 1.05 : 1 }}
+              transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            />
             
-            {/* Name */}
-            <motion.h3 
-              className="font-serif text-heading text-parchment mb-3"
-              animate={{ y: isHovered ? -4 : 0 }}
-              transition={{ duration: 0.4, delay: 0.05 }}
-            >
-              {fragrance.name}
-            </motion.h3>
+            {/* Overlay Gradient */}
+            <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent opacity-80" />
             
-            {/* Description */}
-            <motion.p 
-              className="font-serif text-sm text-parchment/70 italic mb-4"
-              animate={{ y: isHovered ? -4 : 0, opacity: isHovered ? 1 : 0.8 }}
-              transition={{ duration: 0.4, delay: 0.1 }}
-            >
-              "{fragrance.description}"
-            </motion.p>
-
-            {/* Notes Preview */}
-            <motion.div
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: isHovered ? 1 : 0, height: isHovered ? "auto" : 0 }}
-              transition={{ duration: 0.4 }}
-              className="overflow-hidden"
-            >
-              <div className="flex flex-wrap gap-2 mb-4">
-                {fragrance.notes.heart.map((note) => (
-                  <span
-                    key={note}
-                    className="text-xs px-2 py-1 border border-gold/30 text-gold/80 rounded-sm"
-                  >
-                    {note}
-                  </span>
-                ))}
-              </div>
-            </motion.div>
-
-            {/* Price & CTA */}
-            <div className="flex items-center justify-between">
-              <span className="font-sans text-sm text-parchment/60">
-                ${fragrance.price}
-              </span>
-              <motion.button
-                className="text-caption text-gold uppercase tracking-wider group-hover:underline"
-                animate={{ x: isHovered ? 4 : 0 }}
-                transition={{ duration: 0.3 }}
+            {/* Content Overlay */}
+            <div className="absolute inset-0 p-6 flex flex-col justify-end">
+              {/* House */}
+              <motion.p 
+                className="text-caption text-gold/80 uppercase mb-2"
+                animate={{ y: isHovered ? -4 : 0 }}
+                transition={{ duration: 0.4 }}
               >
-                Explore →
-              </motion.button>
+                {fragrance.house}
+              </motion.p>
+              
+              {/* Name */}
+              <motion.h3 
+                className="font-serif text-heading text-parchment mb-3"
+                animate={{ y: isHovered ? -4 : 0 }}
+                transition={{ duration: 0.4, delay: 0.05 }}
+              >
+                {fragrance.name}
+              </motion.h3>
+              
+              {/* Description */}
+              <motion.p 
+                className="font-serif text-sm text-parchment/70 italic mb-4"
+                animate={{ y: isHovered ? -4 : 0, opacity: isHovered ? 1 : 0.8 }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+              >
+                "{fragrance.description}"
+              </motion.p>
+
+              {/* Notes Preview */}
+              <motion.div
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: isHovered ? 1 : 0, height: isHovered ? "auto" : 0 }}
+                transition={{ duration: 0.4 }}
+                className="overflow-hidden"
+              >
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {fragrance.notes.heart.map((note) => (
+                    <span
+                      key={note}
+                      className="text-xs px-2 py-1 border border-gold/30 text-gold/80 rounded-sm"
+                    >
+                      {note}
+                    </span>
+                  ))}
+                </div>
+              </motion.div>
+
+              {/* Price & CTA */}
+              <div className="flex items-center justify-between">
+                <span className="font-sans text-sm text-parchment/60">
+                  ${fragrance.price}
+                </span>
+                <motion.span
+                  className="text-caption text-gold uppercase tracking-wider group-hover:underline"
+                  animate={{ x: isHovered ? 4 : 0 }}
+                  transition={{ duration: 0.3 }}
+                >
+                  Explore →
+                </motion.span>
+              </div>
             </div>
           </div>
         </div>
-      </div>
+      </Link>
     </motion.div>
   );
 };
@@ -188,15 +191,15 @@ export const FeaturedFragrances = () => {
             </motion.h2>
           </div>
           
-          <motion.a
-            href="#atelier"
+          <motion.div
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="nav-link self-start lg:self-auto"
           >
-            View All Fragrances
-          </motion.a>
+            <Link to="/atelier" className="nav-link self-start lg:self-auto">
+              View All Fragrances
+            </Link>
+          </motion.div>
         </div>
 
         {/* Fragrance Grid */}

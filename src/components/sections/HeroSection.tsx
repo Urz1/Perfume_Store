@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 import heroImage from "@/assets/hero-atmosphere.jpg";
 
 export const HeroSection = () => {
@@ -80,12 +81,12 @@ export const HeroSection = () => {
           transition={{ delay: 1.1, duration: 0.8 }}
           className="flex flex-col sm:flex-row gap-4"
         >
-          <a href="#compass" className="btn-bloom">
+          <Link to="/compass" className="btn-bloom">
             Begin Your Journey
-          </a>
-          <a href="#ritual" className="btn-gold">
+          </Link>
+          <Link to="/ritual" className="btn-gold">
             The Sample Ritual
-          </a>
+          </Link>
         </motion.div>
 
         {/* Scroll Indicator */}
