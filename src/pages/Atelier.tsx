@@ -1,112 +1,12 @@
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/sections/Footer";
+import { SEO } from "@/components/common/SEO";
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import fragranceNoir from "@/assets/fragrance-noir.jpg";
-import fragranceBlanc from "@/assets/fragrance-blanc.jpg";
-import fragranceOud from "@/assets/fragrance-oud.jpg";
 import { Link } from "react-router-dom";
-
-const allFragrances = [
-  {
-    id: "noir-absolu",
-    name: "Noir Absolu",
-    house: "House of Shadows",
-    image: fragranceNoir,
-    family: "Oriental",
-    notes: {
-      top: ["Black Pepper", "Cardamom"],
-      heart: ["Rose Absolute", "Oud"],
-      base: ["Amber", "Leather"],
-    },
-    sillage: 8,
-    longevity: 10,
-    description: "A declaration worn in the dark hours. This is the scent of secrets kept.",
-    price: 285,
-  },
-  {
-    id: "jasmine-soleil",
-    name: "Jasmine Soleil",
-    house: "Jardin Perdu",
-    image: fragranceBlanc,
-    family: "Floral",
-    notes: {
-      top: ["Bergamot", "Neroli"],
-      heart: ["Jasmine Sambac", "Orange Blossom"],
-      base: ["White Musk", "Sandalwood"],
-    },
-    sillage: 6,
-    longevity: 7,
-    description: "Morning light through linen curtains. The promise of a day worth living.",
-    price: 245,
-  },
-  {
-    id: "tobacco-ritual",
-    name: "Tobacco Ritual",
-    house: "Maison Fumée",
-    image: fragranceOud,
-    family: "Woody",
-    notes: {
-      top: ["Plum", "Clove"],
-      heart: ["Tobacco Absolute", "Iris"],
-      base: ["Benzoin", "Vetiver"],
-    },
-    sillage: 9,
-    longevity: 12,
-    description: "The closing chapter of an old book. Wisdom wears this coat.",
-    price: 320,
-  },
-  {
-    id: "velvet-smoke",
-    name: "Velvet Smoke",
-    house: "House of Shadows",
-    image: fragranceNoir,
-    family: "Smoky",
-    notes: {
-      top: ["Saffron", "Pink Pepper"],
-      heart: ["Incense", "Labdanum"],
-      base: ["Oud", "Castoreum"],
-    },
-    sillage: 10,
-    longevity: 14,
-    description: "Temples at dawn, smoke curling through sacred halls.",
-    price: 365,
-  },
-  {
-    id: "citrus-ceremony",
-    name: "Citrus Ceremony",
-    house: "Jardin Perdu",
-    image: fragranceBlanc,
-    family: "Fresh",
-    notes: {
-      top: ["Yuzu", "Grapefruit"],
-      heart: ["Neroli", "Petitgrain"],
-      base: ["Cedar", "White Tea"],
-    },
-    sillage: 4,
-    longevity: 5,
-    description: "First light on Mediterranean waters. Awakening incarnate.",
-    price: 195,
-  },
-  {
-    id: "amber-reverie",
-    name: "Amber Reverie",
-    house: "Maison Fumée",
-    image: fragranceOud,
-    family: "Oriental",
-    notes: {
-      top: ["Rum", "Cinnamon"],
-      heart: ["Amber", "Vanilla"],
-      base: ["Musk", "Sandalwood"],
-    },
-    sillage: 7,
-    longevity: 9,
-    description: "Firelight on velvet. The warmth of being held.",
-    price: 275,
-  },
-];
-
-const families = ["All", "Oriental", "Floral", "Woody", "Smoky", "Fresh"];
+import { fragrances, fragranceFamilies, getFragrancesByFamily } from "@/data/fragrances";
+import { useCart } from "@/contexts/CartContext";
+import type { Fragrance } from "@/types";
 
 const FragranceCard = ({ 
   fragrance, 
@@ -114,7 +14,7 @@ const FragranceCard = ({
   isHovered,
   onHover 
 }: { 
-  fragrance: typeof allFragrances[0]; 
+  fragrance: Fragrance; 
   index: number;
   isHovered: boolean;
   onHover: (hovered: boolean) => void;
@@ -199,13 +99,18 @@ const FragranceCard = ({
 const Atelier = () => {
   const [selectedFamily, setSelectedFamily] = useState("All");
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const { addToCart } = useCart();
 
-  const filteredFragrances = selectedFamily === "All" 
-    ? allFragrances 
-    : allFragrances.filter(f => f.family === selectedFamily);
+  const filteredFragrances = getFragrancesByFamily(selectedFamily);
 
   return (
-    <main className="min-h-screen bg-ink">
+    <>
+      <SEO 
+        title="The Atelier - Luxury Fragrances"
+        description="Explore our collection of artisan fragrances. Each composition is a meditation on memory, crafted without compromise."
+        keywords="luxury perfume collection, niche fragrance, oriental perfume, woody fragrance"
+      />
+      <main className="min-h-screen bg-ink">
       <div className="vignette" />
       <Navigation />
       
@@ -251,7 +156,7 @@ const Atelier = () => {
             transition={{ delay: 0.4 }}
             className="flex flex-wrap justify-center gap-4"
           >
-            {families.map((family) => (
+            {fragranceFamilies.map((family) => (
               <button
                 key={family}
                 onClick={() => setSelectedFamily(family)}
@@ -287,6 +192,7 @@ const Atelier = () => {
 
       <Footer />
     </main>
+    </>
   );
 };
 

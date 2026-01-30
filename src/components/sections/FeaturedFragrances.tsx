@@ -1,57 +1,13 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import fragranceNoir from "@/assets/fragrance-noir.jpg";
-import fragranceBlanc from "@/assets/fragrance-blanc.jpg";
-import fragranceOud from "@/assets/fragrance-oud.jpg";
+import { fragrances } from "@/data/fragrances";
+import type { Fragrance } from "@/types";
 
-const fragrances = [
-  {
-    id: "noir-absolu",
-    name: "Noir Absolu",
-    house: "House of Shadows",
-    image: fragranceNoir,
-    notes: {
-      top: ["Black Pepper", "Cardamom"],
-      heart: ["Rose Absolute", "Oud"],
-      base: ["Amber", "Leather"],
-    },
-    sillage: 8,
-    longevity: 10,
-    description: "A declaration worn in the dark hours. This is the scent of secrets kept.",
-    price: 285,
-  },
-  {
-    id: "jasmine-soleil",
-    name: "Jasmine Soleil",
-    house: "Jardin Perdu",
-    image: fragranceBlanc,
-    notes: {
-      top: ["Bergamot", "Neroli"],
-      heart: ["Jasmine Sambac", "Orange Blossom"],
-      base: ["White Musk", "Sandalwood"],
-    },
-    sillage: 6,
-    longevity: 7,
-    description: "Morning light through linen curtains. The promise of a day worth living.",
-    price: 245,
-  },
-  {
-    id: "tobacco-ritual",
-    name: "Tobacco Ritual",
-    house: "Maison Fumée",
-    image: fragranceOud,
-    notes: {
-      top: ["Plum", "Clove"],
-      heart: ["Tobacco Absolute", "Iris"],
-      base: ["Benzoin", "Vetiver"],
-    },
-    sillage: 9,
-    longevity: 12,
-    description: "The closing chapter of an old book. Wisdom wears this coat.",
-    price: 320,
-  },
-];
+import type { Fragrance } from "@/types";
+
+// Featured selection (first 3 fragrances)
+const featuredFragrances = fragrances.slice(0, 3);
 
 const FragranceCard = ({ 
   fragrance, 
@@ -59,7 +15,7 @@ const FragranceCard = ({
   isHovered,
   onHover 
 }: { 
-  fragrance: typeof fragrances[0]; 
+  fragrance: Fragrance; 
   index: number;
   isHovered: boolean;
   onHover: (hovered: boolean) => void;
@@ -204,7 +160,7 @@ export const FeaturedFragrances = () => {
 
         {/* Fragrance Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {fragrances.map((fragrance, i) => (
+          {featuredFragrances.map((fragrance, i) => (
             <FragranceCard
               key={fragrance.id}
               fragrance={fragrance}

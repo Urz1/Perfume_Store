@@ -1,6 +1,9 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
+import { ShoppingBag, User } from "lucide-react";
+import { useCart } from "@/contexts/CartContext";
+import { useAuth } from "@/contexts/AuthContext";
 
 const navItems = [
   { label: "The Atelier", href: "/atelier" },
@@ -13,6 +16,8 @@ const navItems = [
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { itemCount } = useCart();
+  const { isAuthenticated } = useAuth();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,7 +46,18 @@ export const Navigation = () => {
           "Rain on Hot Pavement" — shared by <span className="text-gold">@nocturne.wanderer</span>
         </span>
         <div className="flex items-center gap-6">
-          <Link to="/wardrobe" className="nav-link">Account</Link>
+          <Link to="/wardrobe" className="nav-link flex items-center gap-2">
+            <User className="w-4 h-4" />
+            <span className="hidden sm:inline">{isAuthenticated ? "Account" : "Sign In"}</span>
+          </Link>
+          <Link to="/cart" className="nav-link relative flex items-center gap-2">
+            <ShoppingBag className="w-4 h-4" />
+            {itemCount > 0 && (
+              <span className="absolute -top-2 -right-2 w-5 h-5 bg-gold text-ink text-xs rounded-full flex items-center justify-center font-sans">
+                {itemCount}
+              </span>
+            )}
+          </Link>
         </div>
       </motion.div>
 
@@ -73,11 +89,13 @@ export const Navigation = () => {
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMenuOpen}
             className="lg:hidden relative w-8 h-6 flex flex-col justify-between"
           >
             <motion.span
               animate={isMenuOpen ? { rotate: 45, y: 10 } : { rotate: 0, y: 0 }}
-              className="block w-full h-px bg-parchment origin-left"
+              className="block w-full h-px bg-parchment origin-center"
             />
             <motion.span
               animate={isMenuOpen ? { opacity: 0 } : { opacity: 1 }}
@@ -85,7 +103,7 @@ export const Navigation = () => {
             />
             <motion.span
               animate={isMenuOpen ? { rotate: -45, y: -10 } : { rotate: 0, y: 0 }}
-              className="block w-full h-px bg-parchment origin-left"
+              className="block w-full h-px bg-parchment origin-center"
             />
           </button>
         </div>

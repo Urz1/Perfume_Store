@@ -1,73 +1,131 @@
-# Welcome to your Lovable project
+# Æther & Essence - Luxury Fragrance E-Commerce
 
-## Project info
+A sophisticated luxury fragrance e-commerce platform built with modern web technologies.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Project Overview
 
-## How can I edit this code?
+Æther & Essence is a luxury fragrance house website featuring:
+- Olfactory Compass for personalized fragrance discovery
+- Sample discovery program
+- Shopping cart and wishlist functionality
+- User authentication and wardrobe management
+- Scent memoirs and journal entries
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- **React 18** with TypeScript
+- **Vite** for lightning-fast builds
+- **Tailwind CSS** for styling
+- **Framer Motion** for animations
+- **React Router** for routing
+- **Radix UI** for accessible components
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js 18+ or Bun
+- npm or bun package manager
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```bash
+# Clone the repository
+git clone <repository-url>
 
-Follow these steps:
+# Navigate to the project directory
+cd scented-stories
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Install dependencies
+npm install
+# or
+bun install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
+# or
+bun run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Available Scripts
 
-**Use GitHub Codespaces**
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+- `npm run test` - Run tests
+- `npm run test:watch` - Run tests in watch mode
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Features
 
-## What technologies are used for this project?
+### Core Functionality
+- **Olfactory Compass**: Personalized fragrance discovery based on mood, season, and intensity preferences
+- **Shopping Cart**: Full e-commerce cart with quantity management
+- **User Authentication**: Mock authentication system (ready for backend integration)
+- **Wardrobe Management**: Save and track fragrance collections
+- **Sample Ritual**: Discovery program for trying fragrances before purchasing
+- **Journal/Library**: Scent memoirs and stories
 
-This project is built with:
+### Technical Features
+- Lazy loading and code splitting for optimal performance
+- SEO optimization with meta tags and OpenGraph support
+- Error boundaries for graceful error handling
+- TypeScript strict mode for type safety
+- Responsive design for all devices
+- Accessible components (WCAG compliant)
+- State management with React Context
+- Data abstraction layer for easy API integration
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Project Structure
 
-## How can I deploy this project?
+```
+src/
+├── components/
+│   ├── common/          # Reusable components (ErrorBoundary, SEO, etc.)
+│   ├── layout/          # Layout components (Navigation, Footer)
+│   ├── sections/        # Page sections (Hero, Featured, etc.)
+│   └── ui/              # Shadcn UI components
+├── contexts/            # React Context providers (Cart, Auth, Compass)
+├── data/                # Data layer (fragrances, moods, journal)
+├── hooks/               # Custom React hooks
+├── lib/                 # Utilities and constants
+├── pages/               # Page components
+└── types/               # TypeScript type definitions
+```
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Deployment
 
-## Can I connect a custom domain to my Lovable project?
+### Build for Production
 
-Yes, you can!
+```bash
+npm run build
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+The optimized build will be in the `dist/` directory.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### Deploy to Vercel
+
+```bash
+vercel
+```
+
+### Deploy to Netlify
+
+```bash
+netlify deploy
+```
+
+## Contributing
+
+See [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed development instructions.
+
+## Documentation
+
+- [FIXES_APPLIED.md](FIXES_APPLIED.md) - Comprehensive list of improvements and fixes
+- [SETUP_GUIDE.md](SETUP_GUIDE.md) - Development setup and usage guide
+
+## License
+
+Private - All rights reserved

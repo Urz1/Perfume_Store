@@ -1,24 +1,8 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { ritualSteps, SAMPLE_SET_PRICE } from "@/data/ritual";
 
-const ritualSteps = [
-  {
-    number: "01",
-    title: "Curate Your Coffret",
-    description: "Select five samples from our collection. Each one is an invitation to discover.",
-  },
-  {
-    number: "02",
-    title: "The Settling Period",
-    description: "Allow 14 days. Fragrance needs time to reveal its true character on your skin.",
-  },
-  {
-    number: "03",
-    title: "Commit with Credit",
-    description: "When you find your signature, sample credits apply to your full bottle purchase.",
-  },
-];
 
 export const SampleRitual = () => {
   const ref = useRef<HTMLElement>(null);
@@ -92,7 +76,7 @@ export const SampleRitual = () => {
               className="mt-12"
             >
               <Link to="/ritual" className="btn-gold">
-                Build Your Discovery Set — $60
+                Build Your Discovery Set — ${SAMPLE_SET_PRICE}
               </Link>
               <p className="text-xs text-muted-foreground mt-3">
                 Five 2ml samples, delivered in linen and wax.

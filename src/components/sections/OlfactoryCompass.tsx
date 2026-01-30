@@ -1,15 +1,8 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
-
-const moods = [
-  { id: "midnight-library", label: "Midnight Library", description: "Leather-bound pages, aged wood, a whisper of tobacco" },
-  { id: "rain-pavement", label: "Rain on Hot Pavement", description: "Petrichor, warm stone, the electricity before a storm" },
-  { id: "skin-swimming", label: "Skin After Swimming", description: "Salt, sun-warmed flesh, clean musk" },
-  { id: "garden-dusk", label: "Garden at Dusk", description: "Night-blooming jasmine, damp earth, green stems" },
-  { id: "silk-sheets", label: "Silk Sheets", description: "Warm amber, vanilla, intimate woods" },
-  { id: "winter-fire", label: "Winter by the Fire", description: "Smoky warmth, spiced wine, wool and resin" },
-];
+import { moods } from "@/data/compass";
+import type { Mood } from "@/types";
 
 const MoodOrb = ({ 
   mood, 
