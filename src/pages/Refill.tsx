@@ -3,6 +3,7 @@ import { Footer } from "@/components/sections/Footer";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { useToast } from "@/hooks/use-toast";
 
 const steps = [
   {
@@ -25,6 +26,7 @@ const steps = [
 const Refill = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
+  const { toast } = useToast();
 
   return (
     <main className="min-h-screen bg-ink">
@@ -58,8 +60,8 @@ const Refill = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Fine perfumery and environmental consciousness need not be at odds. 
-            Return your empties, receive credit, and know that luxury can be circular.
+            Ethiopia's Boswellia trees are tapped in cycles, resting for years between harvests. 
+            We honor that same principle — return your empties, receive credit, and know that luxury can be circular.
           </motion.p>
         </div>
       </section>
@@ -125,7 +127,10 @@ const Refill = () => {
               Sign in to generate your prepaid shipping label and start earning credits.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="btn-bloom">Start a Return</button>
+              <button
+                onClick={() => toast({ title: "Returns Portal Coming Soon", description: "Our returns system is being finalized. Please contact us for immediate assistance." })}
+                className="btn-bloom"
+              >Start a Return</button>
               <Link to="/contact" className="btn-gold">Questions?</Link>
             </div>
           </motion.div>

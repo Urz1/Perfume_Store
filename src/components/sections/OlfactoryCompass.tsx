@@ -105,8 +105,8 @@ export const OlfactoryCompass = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Select the atmospheres that speak to you. We'll map your olfactory preferences 
-            and reveal the fragrances waiting to become your signature.
+            From buna ceremonies to highland rain — select the Ethiopian atmospheres 
+            that speak to you, and we'll reveal the fragrances waiting to become your signature.
           </motion.p>
         </div>
 

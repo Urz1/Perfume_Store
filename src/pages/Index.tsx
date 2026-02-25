@@ -10,8 +10,8 @@ const Index = () => {
   return (
     <>
       <SEO 
-        description="Discover luxury fragrances that speak to memory. Each scent is an invitation to remember—or to create moments worth remembering."
-        keywords="luxury perfume, niche fragrance, olfactory compass, fragrance discovery, artisan perfume"
+        description="Ethiopian aromatics distilled into contemporary perfumery. From the land of frankincense and myrrh — where scent is heritage, memory, and art."
+        keywords="Ethiopian perfume, frankincense, myrrh, niche fragrance, Ethiopian aromatics, luxury perfume, Horn of Africa"
       />
       <main className="min-h-screen bg-ink">
       {/* Subtle Vignette Effect */}

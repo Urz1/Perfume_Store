@@ -2,68 +2,76 @@ import type { Mood, Season, Intensity } from "@/types";
 
 export const moods: Mood[] = [
   {
-    id: "midnight-library",
-    label: "Midnight Library",
-    description: "Leather-bound pages, aged wood, a whisper of tobacco",
-    icon: "📚",
+    id: "buna-ceremony",
+    label: "The Buna Ceremony",
+    description: "Roasting coffee, smoldering frankincense, warm clay cups",
+    icon: "☕",
   },
   {
-    id: "rain-pavement",
-    label: "Rain on Hot Pavement",
-    description: "Petrichor, warm stone, the electricity before a storm",
-    icon: "🌧️",
-  },
-  {
-    id: "skin-swimming",
-    label: "Skin After Swimming",
-    description: "Salt, sun-warmed flesh, clean musk",
-    icon: "🏊",
-  },
-  {
-    id: "garden-dusk",
-    label: "Garden at Dusk",
-    description: "Night-blooming jasmine, damp earth, green stems",
-    icon: "🌙",
-  },
-  {
-    id: "silk-sheets",
-    label: "Silk Sheets",
-    description: "Warm amber, vanilla, intimate woods",
-    icon: "🛏️",
-  },
-  {
-    id: "winter-fire",
-    label: "Winter by the Fire",
-    description: "Smoky warmth, spiced wine, wool and resin",
+    id: "meskel-bonfire",
+    label: "Meskel Bonfire",
+    description: "Blazing demera, eucalyptus smoke, the crowd's warmth at dusk",
     icon: "🔥",
   },
   {
-    id: "forest-dawn",
-    label: "Forest at Dawn",
-    description: "Pine needles, morning dew, crisp air",
-    icon: "🌲",
+    id: "highland-rain",
+    label: "Highland Rain",
+    description: "Petrichor on red earth, eucalyptus groves, the Simien mist",
+    icon: "🌧️",
   },
   {
-    id: "spice-market",
-    label: "Spice Market",
-    description: "Saffron, cardamom, exotic resins and leather",
+    id: "merkato-dusk",
+    label: "Merkato at Dusk",
+    description: "Berbere mountains, tanned leather, amber resin, warm bodies",
     icon: "🧂",
+  },
+  {
+    id: "simien-dawn",
+    label: "Simien Dawn",
+    description: "Crisp mountain air, wild koseret, dew on giant lobelia",
+    icon: "🏔️",
+  },
+  {
+    id: "harar-night",
+    label: "Harar by Night",
+    description: "Dark roasted coffee, church incense, ancient stone corridors",
+    icon: "🌙",
+  },
+  {
+    id: "tej-house",
+    label: "The Tej House",
+    description: "Fermented honey wine, gesho bitterness, warm wooden benches",
+    icon: "🍯",
+  },
+  {
+    id: "lalibela-prayer",
+    label: "Lalibela at Prayer",
+    description: "Myrrh and frankincense, beeswax candles, centuries of devotion",
+    icon: "🕯️",
   },
 ];
 
 export const seasons: Season[] = [
   {
     id: "spring",
-    label: "Spring",
-    description: "Fresh beginnings, light florals",
+    label: "Tseday (Spring)",
+    description: "Adey Abeba blooms, fresh rains, renewal",
   },
   {
     id: "summer",
-    label: "Summer",
-    description: "Citrus brightness, aquatic notes",
+    label: "Bega (Dry Season)",
+    description: "Golden light, warm earth, harvest air",
   },
-  { id: "autumn", label: "Autumn", description: "Warm spices, cozy woods" },
-  { id: "winter", label: "Winter", description: "Deep orientals, rich ambers" },
+  {
+    id: "autumn",
+    label: "Meher (Autumn)",
+    description: "Meskel celebrations, warm spices, bonfire smoke",
+  },
+  {
+    id: "winter",
+    label: "Kiremt (Rainy Season)",
+    description: "Deep petrichor, lush green, misty highlands",
+  },
 ];
 
 export const intensities: Intensity[] = [
@@ -71,7 +79,7 @@ export const intensities: Intensity[] = [
     id: "whisper",
     label: "Whisper",
     value: 1,
-    description: "Skin scent, for yourself",
+    description: "A skin scent, for yourself alone",
   },
   {
     id: "intimate",

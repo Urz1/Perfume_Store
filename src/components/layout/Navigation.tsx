@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { ShoppingBag, User } from "lucide-react";
 import { useCart } from "@/contexts/CartContext";
 import { useAuth } from "@/contexts/AuthContext";
+import { Logo } from "@/components/common/Logo";
 
 const navItems = [
   { label: "The Atelier", href: "/atelier" },
@@ -43,7 +44,7 @@ export const Navigation = () => {
         }}
       >
         <span className="text-muted-foreground font-sans italic">
-          "Rain on Hot Pavement" — shared by <span className="text-gold">@nocturne.wanderer</span>
+          "The Buna Ceremony"   shared by <span className="text-gold">@addis.essence</span>
         </span>
         <div className="flex items-center gap-6">
           <Link to="/wardrobe" className="nav-link flex items-center gap-2">
@@ -70,11 +71,8 @@ export const Navigation = () => {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="group">
-            <h1 className="font-serif text-2xl tracking-wide text-parchment">
-              <span className="text-gradient-gold">Æther</span>
-              <span className="text-parchment/60 font-light ml-1">& Essence</span>
-            </h1>
+          <Link to="/" className="group" aria-label="Æther & Essence - Home">
+            <Logo iconSize={32} />
           </Link>
 
           {/* Desktop Nav */}

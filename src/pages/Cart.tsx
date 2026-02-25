@@ -4,10 +4,13 @@ import { SEO } from "@/components/common/SEO";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useCart } from "@/contexts/CartContext";
+import { useToast } from "@/hooks/use-toast";
+import { SAMPLE_PRICE, SHIPPING_THRESHOLD_FREE, STANDARD_SHIPPING } from "@/lib/constants";
 import { Trash2, Plus, Minus } from "lucide-react";
 
 const Cart = () => {
   const { items, removeFromCart, updateQuantity, cartTotal, itemCount, clearCart } = useCart();
+  const { toast } = useToast();
 
   if (items.length === 0) {
     return (
@@ -159,7 +162,7 @@ const Cart = () => {
                         </div>
 
                         <p className="font-sans text-lg text-parchment">
-                          ${item.type === 'sample' ? 12 * item.quantity : item.fragrance.price * item.quantity}
+                          ${item.type === 'sample' ? SAMPLE_PRICE * item.quantity : item.fragrance.price * item.quantity}
                         </p>
                       </div>
                     </div>
@@ -196,7 +199,7 @@ const Cart = () => {
                   <div className="flex justify-between text-sm">
                     <span className="text-muted-foreground">Shipping</span>
                     <span className="text-parchment">
-                      {cartTotal >= 150 ? 'FREE' : '$10'}
+                      {cartTotal >= SHIPPING_THRESHOLD_FREE ? 'FREE' : `$${STANDARD_SHIPPING}`}
                     </span>
                   </div>
                 </div>
@@ -204,11 +207,14 @@ const Cart = () => {
                 <div className="flex justify-between mb-8">
                   <span className="font-serif text-xl text-parchment">Total</span>
                   <span className="font-serif text-xl text-gold">
-                    ${cartTotal >= 150 ? cartTotal : cartTotal + 10}
+                    ${cartTotal >= SHIPPING_THRESHOLD_FREE ? cartTotal : cartTotal + STANDARD_SHIPPING}
                   </span>
                 </div>
 
-                <button className="btn-gold w-full mb-4">
+                <button
+                  onClick={() => toast({ title: "Checkout Coming Soon", description: "Our secure checkout experience is being crafted. Stay tuned." })}
+                  className="btn-gold w-full mb-4"
+                >
                   Proceed to Checkout
                 </button>
                 
@@ -217,9 +223,9 @@ const Cart = () => {
                 </Link>
 
                 {/* Free Shipping Notice */}
-                {cartTotal < 150 && (
+                {cartTotal < SHIPPING_THRESHOLD_FREE && (
                   <p className="text-xs text-muted-foreground text-center mt-4">
-                    Add ${150 - cartTotal} more for free shipping
+                    Add ${SHIPPING_THRESHOLD_FREE - cartTotal} more for free shipping
                   </p>
                 )}
               </motion.div>

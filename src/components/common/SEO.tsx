@@ -9,15 +9,15 @@ interface SEOProps {
   canonicalUrl?: string;
 }
 
-const DEFAULT_TITLE = "Æther & Essence - Luxury Fragrance House";
-const DEFAULT_DESCRIPTION = "A house devoted to the art of olfaction. Each composition is a meditation on memory, crafted without compromise.";
-const DEFAULT_KEYWORDS = "luxury perfume, niche fragrance, artisan perfume, olfactory compass, fragrance discovery";
+const DEFAULT_TITLE = "Æther & Essence - Ethiopian Luxury Perfumery";
+const DEFAULT_DESCRIPTION = "Ethiopian aromatics distilled into contemporary perfumery. From the land of frankincense and myrrh — where scent is heritage, memory, and art.";
+const DEFAULT_KEYWORDS = "Ethiopian perfume, frankincense, myrrh, niche fragrance, Ethiopian aromatics, luxury perfume, Horn of Africa";
 
 export const SEO = ({
   title,
   description = DEFAULT_DESCRIPTION,
   keywords = DEFAULT_KEYWORDS,
-  ogImage = "/og-image.jpg",
+  ogImage = "/favicon.svg",
   ogType = "website",
   canonicalUrl,
 }: SEOProps) => {

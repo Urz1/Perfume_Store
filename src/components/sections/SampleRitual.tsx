@@ -1,7 +1,8 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import { ritualSteps, SAMPLE_SET_PRICE } from "@/data/ritual";
+import { ritualSteps } from "@/data/ritual";
+import { SAMPLE_SET_PRICE } from "@/lib/constants";
 
 
 export const SampleRitual = () => {
@@ -44,9 +45,9 @@ export const SampleRitual = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="font-sans text-body-lg text-muted-foreground mb-12"
             >
-              Fine fragrance is not meant to be purchased blind. Our discovery program 
-              transforms sampling into a curated journey—one where patience reveals truth 
-              and commitment is rewarded.
+              In Ethiopia, the buna ceremony teaches patience — three pours before blessing. 
+              Our discovery program follows the same philosophy: let each scent settle on your skin 
+              before you commit.
             </motion.p>
 
             {/* Steps */}
@@ -76,10 +77,10 @@ export const SampleRitual = () => {
               className="mt-12"
             >
               <Link to="/ritual" className="btn-gold">
-                Build Your Discovery Set — ${SAMPLE_SET_PRICE}
+                Build Your Discovery Set   ${SAMPLE_SET_PRICE}
               </Link>
               <p className="text-xs text-muted-foreground mt-3">
-                Five 2ml samples, delivered in linen and wax.
+                Five 2ml samples, delivered in handwoven Ethiopian cotton.
               </p>
             </motion.div>
           </div>

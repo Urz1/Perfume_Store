@@ -6,7 +6,7 @@ const shippingOptions = [
   {
     title: "Standard Shipping",
     time: "5-7 business days",
-    price: "Free over $100",
+    price: "Free over $150",
     details: "Secure packaging with temperature-controlled transit during extreme weather.",
   },
   {
@@ -56,8 +56,8 @@ const Shipping = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Every package is prepared with the same care we put into our fragrances. 
-            Secure, discreet, and designed to arrive in perfect condition.
+            Every package is wrapped with the same care as our fragrances — secured in 
+            handwoven Ethiopian cotton, discreet, and designed to arrive in perfect condition.
           </motion.p>
         </div>
       </section>
@@ -109,9 +109,9 @@ const Shipping = () => {
             <div className="p-6 border border-parchment/10 rounded-sm">
               <h3 className="font-serif text-lg text-gold mb-4">Packaging Promise</h3>
               <p className="text-sm text-muted-foreground">
-                All bottles are individually wrapped in tissue, cushioned in custom 
-                foam inserts, and sealed in our signature boxes. Outer packaging is 
-                always discreet with no product descriptions visible.
+                All bottles are individually wrapped in handwoven Ethiopian cotton, 
+                cushioned in custom inserts, and sealed in our signature boxes. 
+                Outer packaging is always discreet with no product descriptions visible.
               </p>
             </div>
             

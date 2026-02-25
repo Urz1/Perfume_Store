@@ -4,8 +4,6 @@ import { Link } from "react-router-dom";
 import { fragrances } from "@/data/fragrances";
 import type { Fragrance } from "@/types";
 
-import type { Fragrance } from "@/types";
-
 // Featured selection (first 3 fragrances)
 const featuredFragrances = fragrances.slice(0, 3);
 
@@ -143,7 +141,7 @@ export const FeaturedFragrances = () => {
               transition={{ duration: 0.8, delay: 0.1 }}
               className="font-serif text-display text-parchment"
             >
-              Signature Compositions
+              Ethiopian Compositions
             </motion.h2>
           </div>
           

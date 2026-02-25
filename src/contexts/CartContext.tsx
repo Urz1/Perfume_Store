@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useCallback, ReactNode } from "react";
 import type { CartItem, Fragrance } from "@/types";
+import { SAMPLE_PRICE } from "@/lib/constants";
 
 interface CartContextType {
   items: CartItem[];
@@ -78,7 +79,7 @@ export const CartProvider: React.FC<CartProviderProps> = ({ children }) => {
   }, []);
 
   const cartTotal = items.reduce((total, item) => {
-    const price = item.type === "sample" ? 12 : item.fragrance.price;
+    const price = item.type === "sample" ? SAMPLE_PRICE : item.fragrance.price;
     return total + price * item.quantity;
   }, 0);
 

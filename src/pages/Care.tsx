@@ -2,6 +2,7 @@ import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/sections/Footer";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 
 const careTips = [
   {
@@ -17,7 +18,7 @@ const careTips = [
       },
       {
         title: "Original Packaging",
-        description: "The box isn't just for aesthetics—it provides additional protection from light and temperature.",
+        description: "The box isn't just for aesthetics it provides additional protection from light and temperature.",
       },
     ],
   },
@@ -34,7 +35,7 @@ const careTips = [
       },
       {
         title: "Hair & Fabric",
-        description: "Spray on hair from a distance. For fabric, test in an inconspicuous area first—oils can stain.",
+        description: "Spray on hair from a distance. For fabric, test in an inconspicuous area first oils can stain.",
       },
     ],
   },
@@ -93,8 +94,9 @@ const Care = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            A fine fragrance is an investment. Proper care ensures your bottles 
-            maintain their integrity for years, revealing their evolution over time.
+            Ethiopian frankincense improves with age when stored properly. 
+            The same applies to fine fragrance — proper care ensures your bottles 
+            reveal deeper character over time.
           </motion.p>
         </div>
       </section>
@@ -148,7 +150,7 @@ const Care = () => {
               Our fragrance consultants are available to answer any questions 
               about storage, application, or scent recommendations.
             </p>
-            <button className="btn-bloom">Contact a Consultant</button>
+            <Link to="/contact" className="btn-bloom">Contact a Consultant</Link>
           </motion.div>
         </div>
       </section>

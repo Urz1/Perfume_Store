@@ -1,7 +1,7 @@
 // Application-wide constants
 
 export const APP_NAME = "Æther & Essence";
-export const APP_TAGLINE = "A House of Olfactory Art";
+export const APP_TAGLINE = "From the Land of Frankincense & Myrrh";
 
 // Pricing
 export const SAMPLE_PRICE = 12;

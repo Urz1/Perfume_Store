@@ -1,35 +1,41 @@
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/sections/Footer";
+import { SEO } from "@/components/common/SEO";
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { useCart } from "@/contexts/CartContext";
+import { useToast } from "@/hooks/use-toast";
+import { fragrances } from "@/data/fragrances";
+import { SAMPLE_SET_PRICE } from "@/lib/constants";
 import fragranceNoir from "@/assets/fragrance-noir.jpg";
 import fragranceBlanc from "@/assets/fragrance-blanc.jpg";
 import fragranceOud from "@/assets/fragrance-oud.jpg";
 
 const samples = [
-  { id: "noir-absolu", name: "Noir Absolu", house: "House of Shadows", image: fragranceNoir, family: "Oriental" },
-  { id: "jasmine-soleil", name: "Jasmine Soleil", house: "Jardin Perdu", image: fragranceBlanc, family: "Floral" },
-  { id: "tobacco-ritual", name: "Tobacco Ritual", house: "Maison Fumée", image: fragranceOud, family: "Woody" },
-  { id: "velvet-smoke", name: "Velvet Smoke", house: "House of Shadows", image: fragranceNoir, family: "Smoky" },
-  { id: "citrus-ceremony", name: "Citrus Ceremony", house: "Jardin Perdu", image: fragranceBlanc, family: "Fresh" },
-  { id: "amber-reverie", name: "Amber Reverie", house: "Maison Fumée", image: fragranceOud, family: "Oriental" },
+  { id: "lalibela-noir", name: "Lalibela Noir", house: "Bét Itan", image: fragranceNoir, family: "Oriental" },
+  { id: "adey-abeba", name: "Adey Abeba", house: "Gannat Adey", image: fragranceBlanc, family: "Floral" },
+  { id: "timiz-oud", name: "Timiz & Oud", house: "Maison Aksum", image: fragranceOud, family: "Woody" },
+  { id: "itan-qeddus", name: "Itan Qeddus", house: "Bét Itan", image: fragranceNoir, family: "Smoky" },
+  { id: "harar-morning", name: "Harar Morning", house: "Gannat Adey", image: fragranceBlanc, family: "Fresh" },
+  { id: "axum-amber", name: "Axum Amber", house: "Maison Aksum", image: fragranceOud, family: "Oriental" },
 ];
 
 const ritualSteps = [
   {
     number: "01",
     title: "Select Your Five",
-    description: "Choose five samples that intrigue you. We encourage variety—let curiosity guide you.",
+    description: "Choose five samples that intrigue you. We encourage variety let curiosity guide you.",
   },
   {
     number: "02",
     title: "The Arrival",
-    description: "Your coffret arrives in linen and wax. Allow 24 hours for the vials to rest after travel.",
+    description: "Your coffret arrives wrapped in handwoven Ethiopian cotton. Allow 24 hours for the vials to rest after travel.",
   },
   {
     number: "03",
     title: "The Settling",
-    description: "Wear each sample for a full day. Skin chemistry needs time—14 days to know the truth.",
+    description: "Wear each sample for a full day. Skin chemistry needs time 14 days to know the truth.",
   },
   {
     number: "04",
@@ -42,6 +48,21 @@ const Ritual = () => {
   const [selectedSamples, setSelectedSamples] = useState<string[]>([]);
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
+  const { addToCart } = useCart();
+  const { toast } = useToast();
+  const navigate = useNavigate();
+
+  const handleCompleteSet = () => {
+    selectedSamples.forEach((sampleId) => {
+      const fragrance = fragrances.find((f) => f.id === sampleId);
+      if (fragrance) addToCart(fragrance, "sample");
+    });
+    toast({
+      title: "Discovery Set Added",
+      description: `${selectedSamples.length} samples have been added to your cart.`,
+    });
+    navigate("/cart");
+  };
 
   const toggleSample = (id: string) => {
     setSelectedSamples((prev) =>
@@ -54,6 +75,11 @@ const Ritual = () => {
   };
 
   return (
+    <>
+    <SEO
+      title="The Ritual - Sample Discovery Program"
+      description="Fine fragrance is not meant to be purchased blind. Our discovery program transforms sampling into a curated journey."
+    />
     <main className="min-h-screen bg-ink">
       <div className="vignette" />
       <Navigation />
@@ -86,7 +112,7 @@ const Ritual = () => {
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
             Fine fragrance is not meant to be purchased blind. Our discovery program 
-            transforms sampling into a curated journey—patience reveals truth, 
+            transforms sampling into a curated journey patience reveals truth, 
             and commitment is rewarded.
           </motion.p>
         </div>
@@ -214,11 +240,12 @@ const Ritual = () => {
           >
             <button
               disabled={selectedSamples.length < 5}
+              onClick={handleCompleteSet}
               className={`btn-bloom ${selectedSamples.length < 5 ? "opacity-50 cursor-not-allowed" : ""}`}
             >
               {selectedSamples.length < 5 
                 ? `Select ${5 - selectedSamples.length} more sample${5 - selectedSamples.length > 1 ? 's' : ''}`
-                : "Complete Your Discovery Set — $60"
+                : `Complete Your Discovery Set — $${SAMPLE_SET_PRICE}`
               }
             </button>
             <p className="text-xs text-muted-foreground mt-4">
@@ -230,6 +257,7 @@ const Ritual = () => {
 
       <Footer />
     </main>
+    </>
   );
 };
 

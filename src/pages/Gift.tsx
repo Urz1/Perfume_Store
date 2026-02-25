@@ -3,6 +3,7 @@ import { Footer } from "@/components/sections/Footer";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { useToast } from "@/hooks/use-toast";
 
 const giftOptions = [
   {
@@ -16,14 +17,14 @@ const giftOptions = [
     title: "Discovery Coffret",
     price: 60,
     description: "A curated selection of 5 samples, chosen by you or by our perfumers based on your description of the recipient.",
-    features: ["5 × 2ml samples", "Linen presentation box", "Personal message card"],
+    features: ["5 × 2ml samples", "Handwoven cotton presentation box", "Personal message card"],
     highlight: false,
   },
   {
     title: "Full Bottle Gift",
     price: "245+",
     description: "The ultimate gesture. Select any fragrance from our collection, presented in our signature gift packaging.",
-    features: ["Any full bottle", "Luxury gift wrap", "Calligraphy card option"],
+    features: ["Any full bottle", "Luxury gift wrap", "Ge'ez calligraphy card option"],
     highlight: false,
   },
 ];
@@ -31,6 +32,7 @@ const giftOptions = [
 const Gift = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
+  const { toast } = useToast();
 
   return (
     <main className="min-h-screen bg-ink">
@@ -64,8 +66,8 @@ const Gift = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Perfume as a gift carries weight—it's intimate, personal, and easily wrong. 
-            We've designed our gifting experience to remove the anxiety while preserving the romance.
+            In Ethiopian tradition, gifting is an act of honor. We've designed our gifting 
+            experience to carry that weight — intimate, personal, and presented with ceremony.
           </motion.p>
         </div>
       </section>
@@ -105,7 +107,10 @@ const Gift = () => {
                   ))}
                 </ul>
                 
-                <button className={option.highlight ? "btn-bloom w-full" : "btn-gold w-full"}>
+                <button
+                  onClick={() => toast({ title: "Gift Service Coming Soon", description: `${option.title} will be available shortly. Contact us for immediate gifting assistance.` })}
+                  className={option.highlight ? "btn-bloom w-full" : "btn-gold w-full"}
+                >
                   Select
                 </button>
               </motion.div>
@@ -128,8 +133,8 @@ const Gift = () => {
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
               Every gift includes the option of a wax-sealed card with a personal message. 
-              For an additional fee, we offer calligraphy services—your words, 
-              handwritten by our in-house calligrapher.
+              For an additional fee, we offer Ge'ez script calligraphy — your words rendered 
+              in Ethiopia's ancient alphabet by our in-house calligrapher.
             </p>
             <Link to="/contact" className="btn-gold">
               Inquire About Custom Options

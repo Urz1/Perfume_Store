@@ -2,41 +2,43 @@ import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/sections/Footer";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import heroImage from "@/assets/hero-atmosphere.jpg";
+import fragranceNoir from "@/assets/fragrance-noir.jpg";
+import fragranceBlanc from "@/assets/fragrance-blanc.jpg";
+import fragranceOud from "@/assets/fragrance-oud.jpg";
 
 const perfumers = [
   {
-    id: "marie-laurent",
-    name: "Marie Laurent",
-    title: "Master Perfumer",
-    house: "House of Shadows",
-    origin: "Grasse, France",
-    specialty: "Oriental & Oud compositions",
-    quote: "A fragrance should haunt you gently, like a half-remembered dream.",
-    image: heroImage,
-    fragrances: ["Noir Absolu", "Velvet Smoke"],
+    id: "tigist-bekele",
+    name: "Tigist Bekele",
+    title: "Master Perfumer & Founder",
+    house: "Bét Itan",
+    origin: "Addis Ababa, Ethiopia — trained in Grasse",
+    specialty: "Frankincense & Oud compositions rooted in Ethiopian church incense traditions",
+    quote: "My grandmother's qimam smoke taught me more about perfumery than any school in Grasse ever could.",
+    image: fragranceNoir,
+    fragrances: ["Lalibela Noir", "Itan Qeddus"],
   },
   {
-    id: "alessandro-rossi",
-    name: "Alessandro Rossi",
+    id: "yared-desta",
+    name: "Yared Desta",
     title: "Senior Perfumer",
-    house: "Jardin Perdu",
-    origin: "Florence, Italy",
-    specialty: "Floral & Fresh compositions",
-    quote: "The best florals capture not the flower, but the feeling of standing in the garden.",
-    image: heroImage,
-    fragrances: ["Jasmine Soleil", "Citrus Ceremony"],
+    house: "Gannat Adey",
+    origin: "Jimma, Ethiopia — trained in Florence",
+    specialty: "Floral & Fresh compositions inspired by the Ethiopian highlands",
+    quote: "The Adey Abeba blooms once a year. A perfumer's job is to make it bloom forever.",
+    image: fragranceBlanc,
+    fragrances: ["Adey Abeba", "Harar Morning"],
   },
   {
-    id: "james-chen",
-    name: "James Chen",
+    id: "meron-hailu",
+    name: "Meron Hailu",
     title: "Master Perfumer",
-    house: "Maison Fumée",
-    origin: "Shanghai, China",
-    specialty: "Woody & Smoky compositions",
-    quote: "Smoke is memory made visible. I try to capture where it goes when it disappears.",
-    image: heroImage,
-    fragrances: ["Tobacco Ritual", "Amber Reverie"],
+    house: "Maison Aksum",
+    origin: "Harar, Ethiopia — trained in New York",
+    specialty: "Woody & Oriental compositions blending Ethiopian spices with modern structure",
+    quote: "Every spice in Merkato has a story older than perfumery itself. I just translate.",
+    image: fragranceOud,
+    fragrances: ["Timiz & Oud", "Axum Amber"],
   },
 ];
 
@@ -139,8 +141,8 @@ const Perfumers = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            The invisible architects of memory. Each master brings decades of expertise, 
-            a personal philosophy, and an unwavering commitment to the art.
+            Rooted in the ancient aromatic traditions of the Horn of Africa. Each master 
+            bridges Ethiopian heritage with contemporary perfumery — frankincense to flacon.
           </motion.p>
         </div>
       </section>

@@ -49,7 +49,7 @@ export const HeroSection = () => {
           transition={{ delay: 0.5, duration: 0.8 }}
           className="text-caption text-muted-foreground uppercase mb-6"
         >
-          A House of Olfactory Art
+          From the Land of Frankincense & Myrrh
         </motion.p>
 
         {/* Main Headline */}
@@ -60,7 +60,7 @@ export const HeroSection = () => {
           className="font-serif text-display-lg md:text-display-xl text-parchment max-w-4xl leading-none mb-8"
         >
           Scent as
-          <span className="block text-gradient-gold italic">Memory</span>
+          <span className="block text-gradient-gold italic">Heritage</span>
         </motion.h1>
 
         {/* Subtitle */}
@@ -70,8 +70,8 @@ export const HeroSection = () => {
           transition={{ delay: 0.9, duration: 0.8 }}
           className="font-sans text-body-lg text-parchment/60 max-w-xl mb-12 font-light"
         >
-          Each fragrance is an invitation to remember—or to create 
-          moments worth remembering.
+          Ethiopian aromatics distilled into contemporary perfumery. 
+          Where ancient incense traditions meet modern olfactory art.
         </motion.p>
 
         {/* CTAs */}

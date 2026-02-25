@@ -1,6 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { Logo } from "@/components/common/Logo";
 
 const footerLinks = {
   discover: [
@@ -38,10 +39,10 @@ export const Footer = () => {
           className="max-w-3xl mx-auto"
         >
           <p className="font-serif text-heading text-parchment/80 italic mb-6">
-            "Perfume is the art that makes memory speak."
+            "From the land of frankincense and myrrh — where scent is prayer, memory, and welcome."
           </p>
           <cite className="text-caption text-gold not-italic uppercase tracking-widest">
-            — The House Philosophy
+              Bét Itan — House of Incense
           </cite>
         </motion.blockquote>
       </div>
@@ -56,11 +57,8 @@ export const Footer = () => {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.2, duration: 0.6 }}
             >
-              <Link to="/" className="inline-block">
-                <h3 className="font-serif text-2xl text-parchment mb-4">
-                  <span className="text-gradient-gold">Æther</span>
-                  <span className="text-parchment/60 font-light ml-1">& Essence</span>
-                </h3>
+              <Link to="/" className="inline-block mb-4" aria-label="Æther & Essence - Home">
+                <Logo iconSize={32} />
               </Link>
             </motion.div>
             
@@ -70,8 +68,8 @@ export const Footer = () => {
               transition={{ delay: 0.3, duration: 0.6 }}
               className="font-sans text-sm text-muted-foreground max-w-xs mb-6"
             >
-              A house devoted to the art of olfaction. Each composition is a meditation 
-              on memory, crafted without compromise.
+              Born from Ethiopia's ancient aromatic heritage — the land of frankincense, 
+              myrrh, and coffee. Each composition bridges tradition and contemporary art.
             </motion.p>
 
             {/* Newsletter */}
@@ -127,7 +125,7 @@ export const Footer = () => {
           className="mt-16 pt-8 border-t border-parchment/5 flex flex-col md:flex-row items-center justify-between gap-4"
         >
           <p className="text-xs text-muted-foreground">
-            © 2025 Æther & Essence. All rights reserved.
+            © 2026 Æther & Essence. Addis Ababa, Ethiopia. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link to="/privacy" className="text-xs text-muted-foreground hover:text-parchment transition-colors">

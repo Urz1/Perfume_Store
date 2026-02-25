@@ -1,9 +1,18 @@
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/sections/Footer";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { useToast } from "@/hooks/use-toast";
 
 const Wardrobe = () => {
+  const { toast } = useToast();
+
+  const handleAuthAction = () => {
+    toast({
+      title: "Coming Soon",
+      description: "Account features are being crafted. Check back soon for your personal fragrance wardrobe.",
+    });
+  };
+
   return (
     <main className="min-h-screen bg-ink">
       <div className="vignette" />
@@ -72,10 +81,10 @@ const Wardrobe = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="btn-bloom">
+              <button onClick={handleAuthAction} className="btn-bloom">
                 Sign In
               </button>
-              <button className="btn-gold">
+              <button onClick={handleAuthAction} className="btn-gold">
                 Create Account
               </button>
             </div>
@@ -99,7 +108,7 @@ const Wardrobe = () => {
             {[
               {
                 title: "Occasion Tagging",
-                description: "Tag your fragrances for specific moments—job interviews, date nights, Sunday mornings.",
+                description: "Tag your fragrances for specific moments job interviews, date nights, Sunday mornings.",
                 icon: "🏷️",
               },
               {
