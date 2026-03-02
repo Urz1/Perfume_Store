@@ -14,7 +14,7 @@ const Index = () => {
   return (
     <>
       <SEO
-        description="Find your perfect fragrance. We curate the best perfumes from around the world — try samples, discover your signature scent, and shop with confidence."
+        description="Find your perfect fragrance. We curate the best perfumes from around the world   try samples, discover your signature scent, and shop with confidence."
         keywords="luxury perfume, buy perfume online, fragrance samples, niche fragrance, signature scent"
       />
       <main className="min-h-screen bg-background">

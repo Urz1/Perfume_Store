@@ -29,7 +29,7 @@ export const testimonials: Testimonial[] = [
     id: "t4",
     name: "Michael A.",
     location: "Addis Ababa",
-    text: "Great selection of quality fragrances. The packaging was beautiful and the delivery was fast. Midnight Vetiver is incredible — I get compliments everywhere I go.",
+    text: "Great selection of quality fragrances. The packaging was beautiful and the delivery was fast. Midnight Vetiver is incredible   I get compliments everywhere I go.",
     rating: 5,
     fragrance: "Midnight Vetiver",
   },

@@ -28,7 +28,7 @@ export const OlfactoryCompass = () => {
                 Not Sure Where to Start?
               </h2>
               <p className="text-muted-foreground mb-6 leading-relaxed">
-                Take our quick scent quiz — pick your vibes, tell us when you'll 
+                Take our quick scent quiz   pick your vibes, tell us when you'll 
                 wear it, and we'll match you with fragrances you'll love. 
                 Takes 2 minutes.
               </p>

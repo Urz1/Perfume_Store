@@ -60,7 +60,7 @@ const ProductCard = ({ fragrance, index }: { fragrance: Fragrance; index: number
                 className="w-full py-2.5 bg-white text-black text-sm font-medium rounded-lg hover:bg-gold hover:text-white transition-colors flex items-center justify-center gap-2"
               >
                 <ShoppingBag className="w-4 h-4" />
-                Add to Cart — ${fragrance.price}
+                Add to Cart   ${fragrance.price}
               </button>
             </div>
           </div>

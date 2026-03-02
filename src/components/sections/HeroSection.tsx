@@ -96,11 +96,11 @@ export const HeroSection = () => {
             </motion.div>
           </div>
 
-          {/* Right: Drop Animation — large and centered */}
+          {/* Right: Drop Animation   large and centered */}
           <div className="hidden lg:flex items-center justify-center">
             <div className="relative" style={{ width: 520, height: 520 }}>
 
-              {/* THE DROP — bigger and more visible */}
+              {/* THE DROP   bigger and more visible */}
               <motion.div
                 className="absolute z-10"
                 style={{ top: 0, left: "50%", marginLeft: -16 }}
@@ -128,19 +128,19 @@ export const HeroSection = () => {
                 transition={{ delay: impactTime, duration: 0.6, ease: "easeOut" }}
               />
 
-              {/* RIPPLES — scaled up */}
+              {/* RIPPLES   scaled up */}
               <Ripple delay={impactTime} size={120} />
               <Ripple delay={impactTime + 0.12} size={220} />
               <Ripple delay={impactTime + 0.24} size={340} />
               <Ripple delay={impactTime + 0.36} size={460} />
               <Ripple delay={impactTime + 0.48} size={520} />
 
-              {/* SPLASH DOTS — farther reach */}
+              {/* SPLASH DOTS   farther reach */}
               {[0, 40, 80, 120, 160, 200, 240, 280, 320].map((angle, i) => (
                 <SplashDot key={angle} angle={angle} dist={150 + (i % 3) * 30} delay={impactTime + i * 0.025} size={4 + (i % 3)} />
               ))}
 
-              {/* LOGO — bigger, clearly visible */}
+              {/* LOGO   bigger, clearly visible */}
               <motion.div
                 className="absolute flex items-center justify-center"
                 style={{ inset: 0 }}
@@ -156,7 +156,7 @@ export const HeroSection = () => {
                 </motion.div>
               </motion.div>
 
-              {/* ORBITAL RINGS — bigger */}
+              {/* ORBITAL RINGS   bigger */}
               <motion.div
                 className="absolute rounded-full border border-dashed border-gold/15"
                 style={{ inset: 0 }}
@@ -222,7 +222,7 @@ export const HeroSection = () => {
           </div>
         </div>
 
-        {/* Bestsellers strip below — separated from the animation area */}
+        {/* Bestsellers strip below   separated from the animation area */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

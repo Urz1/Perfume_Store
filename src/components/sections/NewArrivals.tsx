@@ -45,7 +45,7 @@ const ProductCard = ({ fragrance, index }: { fragrance: Fragrance; index: number
                 onClick={handleQuickAdd}
                 className="w-full py-2.5 bg-white text-black text-sm font-medium rounded-lg hover:bg-gold hover:text-white transition-colors"
               >
-                Quick Add — ${fragrance.price}
+                Quick Add   ${fragrance.price}
               </button>
             </div>
           </div>

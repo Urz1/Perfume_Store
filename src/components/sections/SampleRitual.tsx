@@ -76,7 +76,7 @@ export const SampleRitual = () => {
                 to="/ritual"
                 className="inline-flex items-center gap-2 px-8 py-3.5 bg-gold text-foreground font-medium rounded-md text-sm hover:bg-gold/90 transition-colors"
               >
-                Get Your Sample Set — ${SAMPLE_SET_PRICE} <ArrowRight className="w-4 h-4" />
+                Get Your Sample Set   ${SAMPLE_SET_PRICE} <ArrowRight className="w-4 h-4" />
               </Link>
               <p className="text-xs opacity-50">
                 Five 2ml samples · Free shipping · Credit toward full bottles

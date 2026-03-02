@@ -44,7 +44,7 @@ const ProductCard = ({ fragrance, index }: { fragrance: Fragrance; index: number
             </div>
             <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/60 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
               <button onClick={handleQuickAdd} className="w-full py-2.5 bg-white text-black text-sm font-medium rounded-lg hover:bg-gold hover:text-white transition-colors flex items-center justify-center gap-2">
-                <ShoppingBag className="w-4 h-4" /> Add to Cart — ${fragrance.price}
+                <ShoppingBag className="w-4 h-4" /> Add to Cart   ${fragrance.price}
               </button>
             </div>
           </div>
@@ -197,7 +197,7 @@ const FragranceDetail = ({ fragrance }: { fragrance: Fragrance }) => {
                 {/* Actions */}
                 <div className="flex gap-3 mb-4">
                   <button onClick={handleAddToCart} className="btn-gold flex-1 flex items-center justify-center gap-2">
-                    <ShoppingBag className="w-4 h-4" /> Add to Cart — ${selectedSize.price}
+                    <ShoppingBag className="w-4 h-4" /> Add to Cart   ${selectedSize.price}
                   </button>
                   <button
                     onClick={() => { setIsWishlisted(!isWishlisted); toast({ title: isWishlisted ? "Removed from Wishlist" : "Added to Wishlist" }); }}
@@ -209,7 +209,7 @@ const FragranceDetail = ({ fragrance }: { fragrance: Fragrance }) => {
                 </div>
 
                 <button onClick={handleAddSample} className="btn-bloom w-full mb-6">
-                  Try a Sample — ${SAMPLE_PRICE}
+                  Try a Sample   ${SAMPLE_PRICE}
                 </button>
 
                 {/* Trust Signals */}
@@ -312,7 +312,7 @@ const Atelier = () => {
   if (filterParam === "bestsellers") {
     displayFragrances = getBestsellers();
     pageTitle = "Bestsellers";
-    pageSubtitle = "Our most popular fragrances — loved by our customers and recommended by our team.";
+    pageSubtitle = "Our most popular fragrances   loved by our customers and recommended by our team.";
   } else if (filterParam === "new") {
     displayFragrances = getNewArrivals();
     pageTitle = "New Arrivals";
@@ -337,7 +337,7 @@ const Atelier = () => {
   return (
     <>
       <SEO
-        title={`${pageTitle} — Fragrances`}
+        title={`${pageTitle}   Fragrances`}
         description={pageSubtitle}
         keywords="luxury perfume, buy perfume, niche fragrance, oriental perfume, floral perfume"
       />

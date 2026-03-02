@@ -45,7 +45,7 @@ const Ritual = () => {
   return (
     <>
       <SEO
-        title="Sample Sets — Try Before You Buy"
+        title="Sample Sets   Try Before You Buy"
         description="Not sure which fragrance is right? Try our sample discovery sets. Pick 5, wear them, and your sample cost goes toward the full bottle."
       />
       <main className="min-h-screen bg-background">
@@ -155,7 +155,7 @@ const Ritual = () => {
               >
                 {selectedSamples.length < 5
                   ? `Select ${5 - selectedSamples.length} more sample${5 - selectedSamples.length > 1 ? "s" : ""}`
-                  : `Complete Your Discovery Set — $${SAMPLE_SET_PRICE}`}
+                  : `Complete Your Discovery Set   $${SAMPLE_SET_PRICE}`}
                 {selectedSamples.length >= 5 && <ArrowRight className="w-4 h-4" />}
               </button>
               <p className="text-xs text-muted-foreground mt-3">Credit applies to full bottles · 14-day discovery period</p>
