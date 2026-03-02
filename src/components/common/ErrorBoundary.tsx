@@ -32,11 +32,9 @@ export class ErrorBoundary extends Component<Props, State> {
       }
 
       return (
-        <div className="min-h-screen bg-ink flex items-center justify-center px-6">
+        <div className="min-h-screen bg-background flex items-center justify-center px-6">
           <div className="max-w-2xl text-center">
-            <div className="vignette" />
-            
-            <h1 className="font-serif text-display text-parchment mb-6">
+            <h1 className="font-serif text-display text-foreground mb-6">
               Something Went Wrong
             </h1>
             
@@ -45,7 +43,7 @@ export class ErrorBoundary extends Component<Props, State> {
             </p>
             
             {this.state.error && (
-              <div className="mb-8 p-4 bg-ink-light border border-burgundy/30 rounded-sm">
+              <div className="mb-8 p-4 bg-card border border-red-300/30 rounded-lg">
                 <p className="text-sm text-burgundy-light font-mono">
                   {this.state.error.message}
                 </p>

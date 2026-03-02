@@ -25,12 +25,11 @@ const shippingOptions = [
 
 const Shipping = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -45,7 +44,7 @@ const Shipping = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Shipping Information
           </motion.h1>
@@ -56,8 +55,8 @@ const Shipping = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Every package is wrapped with the same care as our fragrances — secured in 
-            handwoven Ethiopian cotton, discreet, and designed to arrive in perfect condition.
+            We ship carefully and discreetly. Every bottle is wrapped in 
+            care and arrives in perfect condition.
           </motion.p>
         </div>
       </section>
@@ -72,10 +71,10 @@ const Shipping = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3 + i * 0.1, duration: 0.6 }}
-                className="p-6 border border-parchment/10 rounded-sm flex flex-col md:flex-row md:items-center justify-between gap-4"
+                className="p-6 border border-border rounded-sm flex flex-col md:flex-row md:items-center justify-between gap-4"
               >
                 <div>
-                  <h3 className="font-serif text-xl text-parchment mb-1">{option.title}</h3>
+                  <h3 className="font-serif text-xl text-foreground mb-1">{option.title}</h3>
                   <p className="text-sm text-muted-foreground">{option.details}</p>
                 </div>
                 <div className="text-right">
@@ -97,7 +96,7 @@ const Shipping = () => {
             viewport={{ once: true }}
             className="grid md:grid-cols-2 gap-8"
           >
-            <div className="p-6 border border-parchment/10 rounded-sm">
+            <div className="p-6 border border-border rounded-sm">
               <h3 className="font-serif text-lg text-gold mb-4">International Shipping</h3>
               <p className="text-sm text-muted-foreground">
                 We ship to over 40 countries. International orders may be subject 
@@ -106,16 +105,16 @@ const Shipping = () => {
               </p>
             </div>
             
-            <div className="p-6 border border-parchment/10 rounded-sm">
+            <div className="p-6 border border-border rounded-sm">
               <h3 className="font-serif text-lg text-gold mb-4">Packaging Promise</h3>
               <p className="text-sm text-muted-foreground">
-                All bottles are individually wrapped in handwoven Ethiopian cotton, 
-                cushioned in custom inserts, and sealed in our signature boxes. 
-                Outer packaging is always discreet with no product descriptions visible.
+                All bottles are individually wrapped in tissue, cushioned in custom 
+                inserts, and sealed in our signature boxes. Outer packaging is 
+                always discreet with no product descriptions visible.
               </p>
             </div>
             
-            <div className="p-6 border border-parchment/10 rounded-sm">
+            <div className="p-6 border border-border rounded-sm">
               <h3 className="font-serif text-lg text-gold mb-4">Track Your Order</h3>
               <p className="text-sm text-muted-foreground">
                 Tracking information is emailed within 24 hours of shipment. 
@@ -124,7 +123,7 @@ const Shipping = () => {
               </p>
             </div>
             
-            <div className="p-6 border border-parchment/10 rounded-sm">
+            <div className="p-6 border border-border rounded-sm">
               <h3 className="font-serif text-lg text-gold mb-4">Extreme Weather</h3>
               <p className="text-sm text-muted-foreground">
                 During heat waves or cold snaps, we may delay shipment to protect 

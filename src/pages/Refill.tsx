@@ -29,12 +29,11 @@ const Refill = () => {
   const { toast } = useToast();
 
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -42,16 +41,16 @@ const Refill = () => {
             transition={{ duration: 0.6 }}
             className="text-caption text-gold uppercase tracking-widest mb-4"
           >
-            Circular Luxury
+            Sustainability
           </motion.p>
           
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
-            The Refill Program
+            Refill & Recycle
           </motion.h1>
           
           <motion.p
@@ -60,8 +59,8 @@ const Refill = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Ethiopia's Boswellia trees are tapped in cycles, resting for years between harvests. 
-            We honor that same principle — return your empties, receive credit, and know that luxury can be circular.
+            Send back your empty bottles, get 15% credit toward your next purchase. 
+            Good for you, good for the planet.
           </motion.p>
         </div>
       </section>
@@ -79,7 +78,7 @@ const Refill = () => {
                 className="text-center"
               >
                 <span className="font-serif text-5xl text-gold block mb-6">{step.number}</span>
-                <h3 className="font-serif text-xl text-parchment mb-4">{step.title}</h3>
+                <h3 className="font-serif text-xl text-foreground mb-4">{step.title}</h3>
                 <p className="text-muted-foreground">{step.description}</p>
               </motion.div>
             ))}
@@ -88,7 +87,7 @@ const Refill = () => {
       </section>
 
       {/* Stats */}
-      <section className="px-6 pb-20 bg-ink-light/50">
+      <section className="px-6 pb-20 bg-card/50">
         <div className="max-w-6xl mx-auto py-20">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             {[
@@ -120,7 +119,7 @@ const Refill = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-serif text-2xl text-parchment mb-4">
+            <h2 className="font-serif text-2xl text-foreground mb-4">
               Ready to Return?
             </h2>
             <p className="text-muted-foreground mb-8">

@@ -5,12 +5,11 @@ import { Link } from "react-router-dom";
 
 const Accessibility = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -25,7 +24,7 @@ const Accessibility = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Accessibility Statement
           </motion.h1>
@@ -52,7 +51,7 @@ const Accessibility = () => {
             className="space-y-12 text-muted-foreground"
           >
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">Our Standards</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">Our Standards</h2>
               <p className="mb-4">
                 Æther & Essence strives to conform to the Web Content Accessibility Guidelines (WCAG) 2.1, 
                 Level AA. These guidelines explain how to make web content more accessible for people with 
@@ -61,7 +60,7 @@ const Accessibility = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">What We Do</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">What We Do</h2>
               <ul className="space-y-3">
                 <li className="flex items-start gap-3">
                   <span className="text-gold mt-1">•</span>
@@ -91,7 +90,7 @@ const Accessibility = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">Scent Descriptions</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">Scent Descriptions</h2>
               <p className="mb-4">
                 As olfaction is an invisible sense, we take special care in our fragrance descriptions. 
                 Each scent profile includes structured alternative text describing the fragrance pyramid, 
@@ -101,20 +100,20 @@ const Accessibility = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">Feedback & Assistance</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">Feedback & Assistance</h2>
               <p className="mb-4">
                 We are continually improving the user experience for everyone, and applying the relevant 
                 accessibility standards. If you encounter any difficulty using our site, or have suggestions 
                 for improvement, please contact us:
               </p>
-              <div className="p-6 border border-parchment/10 rounded-sm">
-                <p className="text-parchment mb-2">Email: accessibility@aetheressence.com</p>
-                <p className="text-parchment">Phone: +1 (800) 555-SCENT</p>
+              <div className="p-6 border border-border rounded-sm">
+                <p className="text-foreground mb-2">Email: accessibility@aetheressence.com</p>
+                <p className="text-foreground">Phone: +1 (800) 555-SCENT</p>
               </div>
             </div>
             
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">Third-Party Content</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">Third-Party Content</h2>
               <p>
                 While we strive to make all content on our website accessible, some third-party content 
                 or applications may not fully meet accessibility standards. We work with our partners 

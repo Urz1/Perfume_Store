@@ -5,12 +5,11 @@ import { Link } from "react-router-dom";
 
 const Returns = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -25,7 +24,7 @@ const Returns = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Returns & Exchanges
           </motion.h1>
@@ -51,8 +50,8 @@ const Returns = () => {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="space-y-12"
           >
-            <div className="border-b border-parchment/10 pb-8">
-              <h2 className="font-serif text-2xl text-parchment mb-4">Full Bottle Returns</h2>
+            <div className="border-b border-border pb-8">
+              <h2 className="font-serif text-2xl text-foreground mb-4">Full Bottle Returns</h2>
               <p className="text-muted-foreground mb-4">
                 Unopened bottles may be returned within 30 days of delivery for a full refund. 
                 The bottle must be in its original packaging with seals intact.
@@ -64,16 +63,16 @@ const Returns = () => {
               </p>
             </div>
             
-            <div className="border-b border-parchment/10 pb-8">
-              <h2 className="font-serif text-2xl text-parchment mb-4">Discovery Sets</h2>
+            <div className="border-b border-border pb-8">
+              <h2 className="font-serif text-2xl text-foreground mb-4">Discovery Sets</h2>
               <p className="text-muted-foreground">
                 Discovery sets are non-refundable due to their nature as sampling products. 
                 However, if you receive a damaged or incorrect set, we'll replace it immediately.
               </p>
             </div>
             
-            <div className="border-b border-parchment/10 pb-8">
-              <h2 className="font-serif text-2xl text-parchment mb-4">Damaged Items</h2>
+            <div className="border-b border-border pb-8">
+              <h2 className="font-serif text-2xl text-foreground mb-4">Damaged Items</h2>
               <p className="text-muted-foreground mb-4">
                 If your order arrives damaged, please contact us within 48 hours with photos. 
                 We'll arrange a replacement at no additional cost and provide a prepaid label 
@@ -84,8 +83,8 @@ const Returns = () => {
               </p>
             </div>
             
-            <div className="border-b border-parchment/10 pb-8">
-              <h2 className="font-serif text-2xl text-parchment mb-4">Gifts</h2>
+            <div className="border-b border-border pb-8">
+              <h2 className="font-serif text-2xl text-foreground mb-4">Gifts</h2>
               <p className="text-muted-foreground">
                 Gifts may be exchanged for store credit. The recipient will receive a gift card 
                 equal to the purchase price, which can be used toward any item in our collection.
@@ -93,7 +92,7 @@ const Returns = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-2xl text-parchment mb-4">How to Start a Return</h2>
+              <h2 className="font-serif text-2xl text-foreground mb-4">How to Start a Return</h2>
               <ol className="text-muted-foreground space-y-3 list-decimal list-inside">
                 <li>Sign into your account and locate your order</li>
                 <li>Select the item(s) you wish to return</li>

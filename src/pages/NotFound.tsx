@@ -12,16 +12,15 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
 
-      <section className="pt-40 pb-32 px-6">
+      <section className="pt-[120px] pb-32 px-6">
         <div className="max-w-2xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="border border-parchment/10 rounded-sm p-16"
+            className="border border-border rounded-sm p-16"
           >
             <motion.span
               initial={{ opacity: 0, scale: 0.8 }}
@@ -32,7 +31,7 @@ const NotFound = () => {
               404
             </motion.span>
 
-            <h1 className="font-serif text-3xl text-parchment mb-4">
+            <h1 className="font-serif text-3xl text-foreground mb-4">
               Page Not Found
             </h1>
 

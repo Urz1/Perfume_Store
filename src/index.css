@@ -12,8 +12,68 @@
 @tailwind utilities;
 
 @layer base {
+  /* ============================
+     LIGHT THEME (default)
+     ============================ */
   :root {
-    /* Core Palette - The Atmosphere */
+    --ink: 35 30% 97%;
+    --ink-light: 35 25% 93%;
+    --ink-lighter: 35 20% 88%;
+    --parchment: 25 20% 12%;
+    --parchment-dark: 25 15% 25%;
+    --liquid-gold: 38 65% 42%;
+    --liquid-gold-bright: 38 70% 48%;
+    --saffron: 38 80% 40%;
+    --burgundy: 350 55% 35%;
+    --burgundy-light: 350 50% 45%;
+    --petal: 0 20% 95%;
+
+    --background: var(--ink);
+    --foreground: var(--parchment);
+    --card: 0 0% 100%;
+    --card-foreground: var(--parchment);
+    --popover: 0 0% 100%;
+    --popover-foreground: var(--parchment);
+    --primary: var(--liquid-gold);
+    --primary-foreground: 0 0% 100%;
+    --secondary: var(--ink-light);
+    --secondary-foreground: var(--parchment);
+    --muted: var(--ink-lighter);
+    --muted-foreground: 25 10% 45%;
+    --accent: var(--saffron);
+    --accent-foreground: 0 0% 100%;
+    --destructive: var(--burgundy);
+    --destructive-foreground: 0 0% 100%;
+    --border: 35 15% 85%;
+    --input: var(--ink-light);
+    --ring: var(--liquid-gold);
+    --radius: 0.375rem;
+
+    --font-serif: "Playfair Display", Georgia, serif;
+    --font-sans: "Inter", system-ui, sans-serif;
+
+    --gradient-gold: linear-gradient(135deg, hsl(var(--liquid-gold)) 0%, hsl(var(--saffron)) 100%);
+    --gradient-mist: linear-gradient(180deg, transparent 0%, hsl(var(--ink) / 0.6) 100%);
+    --gradient-vignette: radial-gradient(ellipse at center, transparent 40%, hsl(var(--ink) / 0.15) 100%);
+
+    --shadow-gold-glow: 0 0 30px hsl(var(--liquid-gold) / 0.2);
+    --shadow-soft: 0 4px 20px hsl(var(--parchment) / 0.06);
+    --shadow-deep: 0 20px 60px hsl(var(--parchment) / 0.1);
+
+    --sidebar-background: var(--ink);
+    --sidebar-foreground: var(--parchment);
+    --sidebar-primary: var(--liquid-gold);
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: var(--ink-lighter);
+    --sidebar-accent-foreground: var(--parchment);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--liquid-gold);
+  }
+
+  /* ============================
+     DARK THEME
+     ============================ */
+  .dark {
     --ink: 240 10% 5%;
     --ink-light: 240 8% 12%;
     --ink-lighter: 240 6% 18%;
@@ -25,8 +85,7 @@
     --burgundy: 350 60% 25%;
     --burgundy-light: 350 55% 35%;
     --petal: 0 25% 92%;
-    
-    /* Semantic Tokens */
+
     --background: var(--ink);
     --foreground: var(--parchment);
     --card: var(--ink-light);
@@ -46,52 +105,35 @@
     --border: 40 10% 20%;
     --input: var(--ink-lighter);
     --ring: var(--liquid-gold);
-    --radius: 0.25rem;
-    
-    /* Typography */
-    --font-serif: "Playfair Display", Georgia, serif;
-    --font-sans: "Inter", system-ui, sans-serif;
-    
-    /* Gradients */
-    --gradient-gold: linear-gradient(135deg, hsl(var(--liquid-gold)) 0%, hsl(var(--saffron)) 100%);
+
     --gradient-mist: linear-gradient(180deg, transparent 0%, hsl(var(--ink) / 0.8) 100%);
     --gradient-vignette: radial-gradient(ellipse at center, transparent 0%, hsl(var(--ink)) 100%);
-    
-    /* Shadows */
+
     --shadow-gold-glow: 0 0 40px hsl(var(--liquid-gold) / 0.3);
     --shadow-soft: 0 4px 20px hsl(var(--ink) / 0.5);
     --shadow-deep: 0 20px 60px hsl(var(--ink) / 0.8);
-    
-    /* Sidebar - keeping for compatibility */
-    --sidebar-background: var(--ink);
-    --sidebar-foreground: var(--parchment);
-    --sidebar-primary: var(--liquid-gold);
-    --sidebar-primary-foreground: var(--ink);
-    --sidebar-accent: var(--ink-lighter);
-    --sidebar-accent-foreground: var(--parchment);
-    --sidebar-border: var(--border);
-    --sidebar-ring: var(--liquid-gold);
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
 
   html {
     scroll-behavior: smooth;
+    font-size: 16px;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
     font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.7;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-serif);
   }
-  
+
   ::selection {
     background: hsl(var(--liquid-gold) / 0.3);
     color: hsl(var(--parchment));
@@ -99,14 +141,13 @@
 }
 
 @layer components {
-  /* Navigation Link with Gold Underline */
   .nav-link {
-    @apply relative inline-block text-sm tracking-widest uppercase;
+    @apply relative inline-block text-base tracking-wide;
     font-family: var(--font-sans);
     color: hsl(var(--parchment) / 0.7);
-    transition: color 0.4s ease;
+    transition: color 0.3s ease;
   }
-  
+
   .nav-link::after {
     content: '';
     @apply absolute bottom-0 left-0 w-full h-px;
@@ -115,167 +156,149 @@
     transform-origin: right;
     transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
   }
-  
+
   .nav-link:hover {
-    color: hsl(var(--parchment));
+    color: hsl(var(--liquid-gold));
   }
-  
+
   .nav-link:hover::after {
     transform: scaleX(1);
     transform-origin: left;
   }
-  
-  /* Bloom Button - Luxury CTA */
+
   .btn-bloom {
-    @apply relative px-8 py-4 overflow-hidden;
+    @apply relative px-8 py-3.5 rounded-md overflow-hidden font-medium;
     background: transparent;
-    border: 1px solid hsl(var(--liquid-gold) / 0.5);
+    border: 1.5px solid hsl(var(--liquid-gold) / 0.6);
     color: hsl(var(--liquid-gold));
     font-family: var(--font-sans);
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    font-size: 0.9375rem;
+    letter-spacing: 0.05em;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   }
-  
+
   .btn-bloom::before {
     content: '';
     @apply absolute inset-0;
     background: hsl(var(--liquid-gold));
     transform: scaleY(0);
     transform-origin: bottom;
-    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: -1;
   }
-  
+
   .btn-bloom:hover {
-    color: hsl(var(--ink));
+    color: #1a1510;
     border-color: hsl(var(--liquid-gold));
     box-shadow: var(--shadow-gold-glow);
   }
-  
+
   .btn-bloom:hover::before {
     transform: scaleY(1);
   }
-  
-  /* Solid Gold Button */
+
   .btn-gold {
-    @apply px-8 py-4;
+    @apply px-8 py-3.5 rounded-md font-medium;
     background: linear-gradient(135deg, hsl(var(--liquid-gold)) 0%, hsl(var(--saffron)) 100%);
-    color: hsl(var(--ink));
+    color: #1a1510;
     font-family: var(--font-sans);
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    transition: all 0.4s ease;
+    font-size: 0.9375rem;
+    letter-spacing: 0.05em;
+    transition: all 0.3s ease;
   }
-  
+
   .btn-gold:hover {
     box-shadow: var(--shadow-gold-glow);
     transform: translateY(-2px);
   }
-  
-  /* Text Gradient */
+
   .text-gradient-gold {
     background: var(--gradient-gold);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
-  
-  /* Decorative Divider */
+
   .divider-gold {
     @apply relative w-24 h-px mx-auto;
     background: linear-gradient(90deg, transparent, hsl(var(--liquid-gold)), transparent);
   }
-  
-  /* Card Hover Effect */
+
   .card-atmospheric {
-    @apply relative overflow-hidden;
-    background: hsl(var(--ink-light));
-    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    @apply relative overflow-hidden rounded-lg;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
   }
-  
-  .card-atmospheric::before {
-    content: '';
-    @apply absolute inset-0 opacity-0;
-    background: linear-gradient(180deg, hsl(var(--liquid-gold) / 0.05) 0%, transparent 100%);
-    transition: opacity 0.6s ease;
-  }
-  
+
   .card-atmospheric:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-deep);
   }
-  
-  .card-atmospheric:hover::before {
-    opacity: 1;
-  }
-  
-  /* Mist Overlay */
+
   .mist-overlay {
     @apply pointer-events-none;
     background: var(--gradient-mist);
   }
-  
-  /* Vignette Effect */
+
   .vignette {
     @apply pointer-events-none fixed inset-0;
     background: var(--gradient-vignette);
+    opacity: 0.3;
+  }
+
+  .dark .vignette {
     opacity: 0.4;
   }
-  
-  /* Atmospheric Text */
+
   .text-whisper {
     color: hsl(var(--parchment) / 0.5);
     font-family: var(--font-serif);
     font-style: italic;
   }
-  
+
   .text-statement {
     color: hsl(var(--parchment));
     font-family: var(--font-sans);
     font-weight: 300;
     letter-spacing: 0.05em;
   }
-  
-  /* Scrollbar Styling */
+
   ::-webkit-scrollbar {
     width: 6px;
   }
-  
+
   ::-webkit-scrollbar-track {
     background: hsl(var(--ink));
   }
-  
+
   ::-webkit-scrollbar-thumb {
     background: hsl(var(--liquid-gold) / 0.3);
     border-radius: 3px;
   }
-  
+
   ::-webkit-scrollbar-thumb:hover {
     background: hsl(var(--liquid-gold) / 0.5);
   }
 }
 
 @layer utilities {
-  /* Animation Utilities */
   .animate-float {
     animation: float 6s ease-in-out infinite;
   }
-  
+
   .animate-pulse-slow {
     animation: pulse-slow 4s ease-in-out infinite;
   }
-  
+
   .animate-shimmer {
     animation: shimmer 3s ease-in-out infinite;
   }
-  
+
   .animate-fade-up {
     animation: fade-up 0.8s ease-out forwards;
   }
-  
+
   .animate-mist {
     animation: mist-flow 20s ease-in-out infinite;
   }

@@ -52,7 +52,7 @@ const careTips = [
       },
       {
         title: "Seasonal Adjustment",
-        description: "Use lighter application in summer (heat intensifies sillage) and more generous in winter.",
+        description: "Use less in summer (heat makes scent stronger) and a bit more in winter.",
       },
     ],
   },
@@ -63,12 +63,11 @@ const Care = () => {
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
 
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -76,16 +75,16 @@ const Care = () => {
             transition={{ duration: 0.6 }}
             className="text-caption text-gold uppercase tracking-widest mb-4"
           >
-            The Knowledge
+            Tips & Guides
           </motion.p>
           
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
-            Scent Care Guide
+            How to Care for Your Fragrance
           </motion.h1>
           
           <motion.p
@@ -94,9 +93,8 @@ const Care = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Ethiopian frankincense improves with age when stored properly. 
-            The same applies to fine fragrance — proper care ensures your bottles 
-            reveal deeper character over time.
+            A few simple tips to make your fragrance last longer 
+            and smell its best every time you wear it.
           </motion.p>
         </div>
       </section>
@@ -112,7 +110,7 @@ const Care = () => {
               transition={{ delay: sectionIndex * 0.2, duration: 0.6 }}
               className="mb-16 last:mb-0"
             >
-              <h2 className="font-serif text-2xl text-gold mb-8 pb-4 border-b border-parchment/10">
+              <h2 className="font-serif text-2xl text-gold mb-8 pb-4 border-b border-border">
                 {section.category}
               </h2>
               
@@ -123,9 +121,9 @@ const Care = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={isInView ? { opacity: 1, y: 0 } : {}}
                     transition={{ delay: sectionIndex * 0.2 + tipIndex * 0.1, duration: 0.6 }}
-                    className="p-6 border border-parchment/10 rounded-sm"
+                    className="p-6 border border-border rounded-sm"
                   >
-                    <h3 className="font-serif text-lg text-parchment mb-3">{tip.title}</h3>
+                    <h3 className="font-serif text-lg text-foreground mb-3">{tip.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{tip.description}</p>
                   </motion.div>
                 ))}
@@ -136,21 +134,21 @@ const Care = () => {
       </section>
 
       {/* FAQ Teaser */}
-      <section className="px-6 pb-32 bg-ink-light/50">
+      <section className="px-6 pb-32 bg-card/50">
         <div className="max-w-2xl mx-auto py-20 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-serif text-2xl text-parchment mb-4">
+            <h2 className="font-serif text-2xl text-foreground mb-4">
               Still Have Questions?
             </h2>
             <p className="text-muted-foreground mb-8">
-              Our fragrance consultants are available to answer any questions 
-              about storage, application, or scent recommendations.
+              Our team is happy to help with any questions about 
+              your fragrance. Just reach out!
             </p>
-            <Link to="/contact" className="btn-bloom">Contact a Consultant</Link>
+            <Link to="/contact" className="btn-bloom">Get in Touch</Link>
           </motion.div>
         </div>
       </section>

@@ -4,12 +4,11 @@ import { motion } from "framer-motion";
 
 const Privacy = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -24,7 +23,7 @@ const Privacy = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Privacy Policy
           </motion.h1>
@@ -51,7 +50,7 @@ const Privacy = () => {
           >
             <div className="space-y-8 text-muted-foreground">
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">Information We Collect</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">Information We Collect</h2>
                 <p className="mb-4">
                   We collect information you provide directly to us, such as when you create an account, 
                   make a purchase, subscribe to our newsletter, or contact us with inquiries.
@@ -63,7 +62,7 @@ const Privacy = () => {
               </div>
               
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">How We Use Your Information</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">How We Use Your Information</h2>
                 <ul className="space-y-2">
                   <li>• To process and fulfill your orders</li>
                   <li>• To send you order confirmations and shipping updates</li>
@@ -74,7 +73,7 @@ const Privacy = () => {
               </div>
               
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">Information Sharing</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">Information Sharing</h2>
                 <p>
                   We do not sell, trade, or otherwise transfer your personal information to outside parties. 
                   This does not include trusted third parties who assist us in operating our website, 
@@ -84,7 +83,7 @@ const Privacy = () => {
               </div>
               
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">Data Security</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">Data Security</h2>
                 <p>
                   We implement a variety of security measures to maintain the safety of your personal 
                   information. Your personal information is contained behind secured networks and is 
@@ -93,7 +92,7 @@ const Privacy = () => {
               </div>
               
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">Your Rights</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">Your Rights</h2>
                 <p className="mb-4">You have the right to:</p>
                 <ul className="space-y-2">
                   <li>• Access the personal information we hold about you</li>
@@ -105,7 +104,7 @@ const Privacy = () => {
               </div>
               
               <div>
-                <h2 className="font-serif text-xl text-parchment mb-4">Contact Us</h2>
+                <h2 className="font-serif text-xl text-foreground mb-4">Contact Us</h2>
                 <p>
                   If you have any questions about this Privacy Policy, please contact us at 
                   privacy@aetheressence.com or write to us at our postal address.

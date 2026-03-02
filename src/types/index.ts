@@ -1,9 +1,20 @@
-// Core type definitions for the application
-
 export interface FragranceNote {
   top: string[];
   heart: string[];
   base: string[];
+}
+
+export interface FragranceSize {
+  ml: number;
+  price: number;
+  label: string;
+}
+
+export interface FragranceReview {
+  author: string;
+  rating: number;
+  text: string;
+  date: string;
 }
 
 export interface Fragrance {
@@ -12,11 +23,17 @@ export interface Fragrance {
   house: string;
   image: string;
   family: string;
+  gender: "unisex" | "men" | "women";
   notes: FragranceNote;
   sillage: number;
   longevity: number;
   description: string;
   price: number;
+  sizes: FragranceSize[];
+  rating: number;
+  reviewCount: number;
+  isBestseller?: boolean;
+  isNew?: boolean;
 }
 
 export interface Mood {
@@ -60,18 +77,28 @@ export interface CartItem {
   fragrance: Fragrance;
   quantity: number;
   type: "full-bottle" | "sample";
+  selectedSize?: FragranceSize;
 }
 
 export interface User {
   id: string;
   name: string;
   email: string;
-  wardrobe: string[]; // fragrance IDs
-  wishlist: string[]; // fragrance IDs
+  wardrobe: string[];
+  wishlist: string[];
 }
 
 export interface CompassPreferences {
   moods: string[];
   season: string | null;
   intensity: string | null;
+}
+
+export interface Testimonial {
+  id: string;
+  name: string;
+  location: string;
+  text: string;
+  rating: number;
+  fragrance: string;
 }

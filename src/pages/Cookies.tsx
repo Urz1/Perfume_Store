@@ -4,12 +4,11 @@ import { motion } from "framer-motion";
 
 const Cookies = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -24,7 +23,7 @@ const Cookies = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Cookie Policy
           </motion.h1>
@@ -50,7 +49,7 @@ const Cookies = () => {
             className="space-y-8 text-muted-foreground"
           >
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">What Are Cookies</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">What Are Cookies</h2>
               <p>
                 Cookies are small text files that are placed on your computer or mobile device when 
                 you visit a website. They are widely used to make websites work more efficiently 
@@ -59,7 +58,7 @@ const Cookies = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">How We Use Cookies</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">How We Use Cookies</h2>
               <p className="mb-4">We use cookies for the following purposes:</p>
               <ul className="space-y-3">
                 <li className="flex items-start gap-3">
@@ -78,7 +77,7 @@ const Cookies = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">Third-Party Cookies</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">Third-Party Cookies</h2>
               <p>
                 We do not use advertising cookies or allow third-party advertising networks to 
                 place cookies on our website. Our commitment to your privacy means we avoid 
@@ -87,7 +86,7 @@ const Cookies = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">Managing Cookies</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">Managing Cookies</h2>
               <p className="mb-4">
                 Most web browsers allow you to control cookies through their settings. You can:
               </p>
@@ -104,7 +103,7 @@ const Cookies = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">Cookie Duration</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">Cookie Duration</h2>
               <p>
                 Session cookies are temporary and are deleted when you close your browser. 
                 Persistent cookies remain on your device for a set period or until you delete them. 
@@ -113,7 +112,7 @@ const Cookies = () => {
             </div>
             
             <div>
-              <h2 className="font-serif text-xl text-parchment mb-4">Updates to This Policy</h2>
+              <h2 className="font-serif text-xl text-foreground mb-4">Updates to This Policy</h2>
               <p>
                 We may update this Cookie Policy from time to time. Any changes will be posted 
                 on this page with an updated revision date.

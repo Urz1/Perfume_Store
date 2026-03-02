@@ -9,28 +9,28 @@ import { fragrances } from "@/data/fragrances";
 import type { Fragrance } from "@/types";
 
 const moods = [
-  { id: "buna-ceremony", label: "The Buna Ceremony", description: "Roasting coffee, smoldering frankincense, warm clay cups", icon: "☕", families: ["Smoky", "Oriental"] },
-  { id: "meskel-bonfire", label: "Meskel Bonfire", description: "Blazing demera, eucalyptus smoke, the crowd's warmth at dusk", icon: "🔥", families: ["Smoky", "Woody"] },
-  { id: "highland-rain", label: "Highland Rain", description: "Petrichor on red earth, eucalyptus groves, the Simien mist", icon: "🌧️", families: ["Fresh", "Woody"] },
-  { id: "merkato-dusk", label: "Merkato at Dusk", description: "Berbere mountains, tanned leather, amber resin, warm bodies", icon: "🧂", families: ["Oriental", "Smoky"] },
-  { id: "simien-dawn", label: "Simien Dawn", description: "Crisp mountain air, wild koseret, dew on giant lobelia", icon: "🏔️", families: ["Fresh", "Floral"] },
-  { id: "harar-night", label: "Harar by Night", description: "Dark roasted coffee, church incense, ancient stone corridors", icon: "🌙", families: ["Oriental", "Woody"] },
-  { id: "tej-house", label: "The Tej House", description: "Fermented honey wine, gesho bitterness, warm wooden benches", icon: "🍯", families: ["Floral", "Woody"] },
-  { id: "lalibela-prayer", label: "Lalibela at Prayer", description: "Myrrh and frankincense, beeswax candles, centuries of devotion", icon: "🕯️", families: ["Smoky", "Oriental"] },
+  { id: "cozy-evening", label: "Cozy Evening", description: "Warm blankets, candles, a hot drink in hand", icon: "🕯️", families: ["Oriental", "Smoky"] },
+  { id: "fresh-morning", label: "Fresh Morning", description: "Clean air, sunshine, that first cup of coffee", icon: "☀️", families: ["Fresh", "Floral"] },
+  { id: "night-out", label: "Night Out", description: "Dressed up, confident, ready to turn heads", icon: "🌙", families: ["Oriental", "Woody"] },
+  { id: "garden-walk", label: "Garden Walk", description: "Flowers, sunshine, a lazy afternoon", icon: "🌸", families: ["Floral", "Fresh"] },
+  { id: "rainy-day", label: "Rainy Day", description: "Warm sweater, a good book, rain on the window", icon: "🌧️", families: ["Woody", "Fresh"] },
+  { id: "beach-sunset", label: "Beach Sunset", description: "Salt air, warm skin, total relaxation", icon: "🏖️", families: ["Fresh", "Floral"] },
+  { id: "winter-fire", label: "By the Fire", description: "Smoky warmth, spiced drinks, good company", icon: "🔥", families: ["Smoky", "Oriental"] },
+  { id: "spice-market", label: "Spice Market", description: "Exotic spices, warm leather, something exciting", icon: "🧂", families: ["Oriental", "Woody"] },
 ];
 
 const seasons = [
-  { id: "spring", label: "Tseday", description: "Adey Abeba blooms, fresh rains, renewal" },
-  { id: "summer", label: "Bega", description: "Golden light, warm earth, harvest air" },
-  { id: "autumn", label: "Meher", description: "Meskel fires, warm spices, bonfire smoke" },
-  { id: "winter", label: "Kiremt", description: "Deep petrichor, lush green, misty highlands" },
+  { id: "spring", label: "Spring", description: "Light florals, fresh starts" },
+  { id: "summer", label: "Summer", description: "Bright citrus, beach vibes" },
+  { id: "autumn", label: "Autumn", description: "Warm spices, cozy woods" },
+  { id: "winter", label: "Winter", description: "Rich amber, deep warmth" },
 ];
 
 const intensities = [
-  { id: "whisper", label: "Whisper", value: 1, description: "Skin scent, for yourself", maxSillage: 4 },
-  { id: "intimate", label: "Intimate", value: 2, description: "Close encounters only", maxSillage: 6 },
-  { id: "signature", label: "Signature", value: 3, description: "Your personal aura", maxSillage: 8 },
-  { id: "statement", label: "Statement", value: 4, description: "Enter the room before you do", maxSillage: 10 },
+  { id: "whisper", label: "Subtle", value: 1, description: "Just for me   close to the skin", maxSillage: 4 },
+  { id: "intimate", label: "Soft", value: 2, description: "Only people close to me will notice", maxSillage: 6 },
+  { id: "signature", label: "Noticeable", value: 3, description: "People around me can smell it", maxSillage: 8 },
+  { id: "statement", label: "Bold", value: 4, description: "I want to fill the room", maxSillage: 10 },
 ];
 
 function getRecommendations(selectedMoods: string[], selectedIntensity: string | null): Fragrance[] {
@@ -95,15 +95,14 @@ const Compass = () => {
   return (
     <>
       <SEO
-        title="Olfactory Compass - Discover Your Ethiopian Signature"
-        description="From buna ceremonies to Meskel bonfires — answer a few questions about your scent memories and discover Ethiopian fragrances that resonate with your soul."
+        title="Scent Quiz - Find Your Perfect Fragrance"
+        description="Answer a few quick questions and we'll recommend the best fragrances for you."
       />
-      <main className="min-h-screen bg-ink">
-        <div className="vignette" />
+      <main className="min-h-screen bg-background">
         <Navigation />
 
         {/* Hero */}
-        <section className="pt-40 pb-12 px-6">
+        <section className="pt-[120px] pb-12 px-6">
           <div className="max-w-4xl mx-auto text-center">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -111,16 +110,16 @@ const Compass = () => {
               transition={{ duration: 0.6 }}
               className="text-caption text-gold uppercase tracking-widest mb-4"
             >
-              The Olfactory Compass
+              Scent Quiz
             </motion.p>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="font-serif text-display-lg text-parchment mb-6"
+              className="font-serif text-display-lg text-foreground mb-6"
             >
-              Discover Your Signature
+              Find Your Perfect Scent
             </motion.h1>
 
             <motion.p
@@ -129,8 +128,8 @@ const Compass = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
             >
-              From the buna ceremony to the highland rain — answer a few questions 
-              and we'll map your olfactory identity to Ethiopian fragrances that resonate with your soul.
+              Answer a few quick questions and we'll 
+              recommend the best fragrances for you.
             </motion.p>
           </div>
         </section>
@@ -171,10 +170,10 @@ const Compass = () => {
                   exit={{ opacity: 0, x: -50 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <h2 className="font-serif text-2xl text-parchment text-center mb-4">
-                    Which atmospheres speak to you?
+                  <h2 className="font-serif text-2xl text-foreground text-center mb-4">
+                    What mood are you going for?
                   </h2>
-                  <p className="text-center text-muted-foreground mb-12">Select up to two</p>
+                  <p className="text-center text-muted-foreground mb-12">Pick up to two</p>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                     {moods.map((mood) => (
@@ -184,12 +183,12 @@ const Compass = () => {
                         className={`group relative p-6 rounded-sm border transition-all duration-500 text-left ${
                           selectedMoods.includes(mood.id)
                             ? "border-gold bg-gold/10"
-                            : "border-parchment/10 hover:border-parchment/30 bg-ink-light/50"
+                            : "border-border hover:border-border bg-card/50"
                         }`}
                       >
                         <span className="text-3xl mb-4 block">{mood.icon}</span>
                         <h4 className={`font-serif text-lg mb-2 transition-colors duration-300 ${
-                          selectedMoods.includes(mood.id) ? "text-gold" : "text-parchment group-hover:text-gold"
+                          selectedMoods.includes(mood.id) ? "text-gold" : "text-foreground group-hover:text-gold"
                         }`}>
                           {mood.label}
                         </h4>
@@ -218,10 +217,10 @@ const Compass = () => {
                   exit={{ opacity: 0, x: -50 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <h2 className="font-serif text-2xl text-parchment text-center mb-4">
-                    When will you wear this most?
+                  <h2 className="font-serif text-2xl text-foreground text-center mb-4">
+                    What season is this for?
                   </h2>
-                  <p className="text-center text-muted-foreground mb-12">Choose your primary season</p>
+                  <p className="text-center text-muted-foreground mb-12">Pick one</p>
 
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
                     {seasons.map((season) => (
@@ -231,11 +230,11 @@ const Compass = () => {
                         className={`p-8 rounded-sm border transition-all duration-500 ${
                           selectedSeason === season.id
                             ? "border-gold bg-gold/10"
-                            : "border-parchment/10 hover:border-parchment/30"
+                            : "border-border hover:border-border"
                         }`}
                       >
                         <h4 className={`font-serif text-xl mb-2 ${
-                          selectedSeason === season.id ? "text-gold" : "text-parchment"
+                          selectedSeason === season.id ? "text-gold" : "text-foreground"
                         }`}>
                           {season.label}
                         </h4>
@@ -257,10 +256,10 @@ const Compass = () => {
                   exit={{ opacity: 0, x: -50 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <h2 className="font-serif text-2xl text-parchment text-center mb-4">
-                    How much presence do you want?
+                  <h2 className="font-serif text-2xl text-foreground text-center mb-4">
+                    How strong do you want it?
                   </h2>
-                  <p className="text-center text-muted-foreground mb-12">Define your sillage preference</p>
+                  <p className="text-center text-muted-foreground mb-12">Pick your vibe</p>
 
                   <div className="flex flex-col gap-4 max-w-lg mx-auto">
                     {intensities.map((intensity) => (
@@ -270,7 +269,7 @@ const Compass = () => {
                         className={`p-6 rounded-sm border transition-all duration-500 flex items-center gap-6 ${
                           selectedIntensity === intensity.id
                             ? "border-gold bg-gold/10"
-                            : "border-parchment/10 hover:border-parchment/30"
+                            : "border-border hover:border-border"
                         }`}
                       >
                         <div className="flex gap-1">
@@ -285,7 +284,7 @@ const Compass = () => {
                         </div>
                         <div className="text-left">
                           <h4 className={`font-serif text-lg ${
-                            selectedIntensity === intensity.id ? "text-gold" : "text-parchment"
+                            selectedIntensity === intensity.id ? "text-gold" : "text-foreground"
                           }`}>
                             {intensity.label}
                           </h4>
@@ -320,12 +319,12 @@ const Compass = () => {
                     />
                   </div>
 
-                  <h2 className="font-serif text-2xl text-parchment mb-4">
-                    Your Olfactory Map is Ready
+                  <h2 className="font-serif text-2xl text-foreground mb-4">
+                    Here Are Your Matches!
                   </h2>
                   <p className="text-muted-foreground mb-12 max-w-md mx-auto">
-                    Based on your Ethiopian scent memories, we've curated these 
-                    fragrances that align with your unique olfactory identity.
+                    Based on your answers, here are the fragrances 
+                    we think you'll love.
                   </p>
 
                   {/* Recommendation Cards */}
@@ -351,8 +350,8 @@ const Compass = () => {
                                   {fragrance.family}
                                 </span>
                                 <p className="text-caption text-gold/80 uppercase mb-1">{fragrance.house}</p>
-                                <h3 className="font-serif text-xl text-parchment mb-1">{fragrance.name}</h3>
-                                <p className="font-sans text-sm text-parchment/60">${fragrance.price}</p>
+                                <h3 className="font-serif text-xl text-foreground mb-1">{fragrance.name}</h3>
+                                <p className="font-sans text-sm text-foreground/60">${fragrance.price}</p>
                               </div>
                             </div>
                           </div>

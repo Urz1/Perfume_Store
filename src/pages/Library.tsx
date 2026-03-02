@@ -26,7 +26,7 @@ const JournalCard = ({
       className="group"
     >
       <Link to={`/library/${entry.id}`} className="block">
-        <div className="grid md:grid-cols-3 gap-6 items-center py-8 border-b border-parchment/10 hover:border-gold/30 transition-colors">
+        <div className="grid md:grid-cols-3 gap-6 items-center py-8 border-b border-border hover:border-gold/30 transition-colors">
           <div className="md:col-span-1 overflow-hidden rounded-sm aspect-video md:aspect-square">
             <motion.img
               src={entry.image}
@@ -45,7 +45,7 @@ const JournalCard = ({
               <span className="text-xs text-muted-foreground">{entry.readTime} read</span>
             </div>
 
-            <h3 className="font-serif text-xl text-parchment group-hover:text-gold transition-colors mb-2">
+            <h3 className="font-serif text-xl text-foreground group-hover:text-gold transition-colors mb-2">
               {entry.title}
             </h3>
 
@@ -53,7 +53,7 @@ const JournalCard = ({
               {entry.excerpt}
             </p>
 
-            <p className="text-caption text-parchment/60">
+            <p className="text-caption text-foreground/60">
               By {entry.author}
             </p>
           </div>
@@ -70,11 +70,10 @@ const JournalDetail = ({ entry }: { entry: JournalEntry }) => {
         title={entry.title}
         description={entry.excerpt}
       />
-      <main className="min-h-screen bg-ink">
-        <div className="vignette" />
+      <main className="min-h-screen bg-background">
         <Navigation />
 
-        <section className="pt-40 pb-12 px-6">
+        <section className="pt-[120px] pb-12 px-6">
           <div className="max-w-3xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -95,12 +94,12 @@ const JournalDetail = ({ entry }: { entry: JournalEntry }) => {
                 <span className="text-xs text-muted-foreground">{entry.readTime} read</span>
               </div>
 
-              <h1 className="font-serif text-display text-parchment mb-4">
+              <h1 className="font-serif text-display text-foreground mb-4">
                 {entry.title}
               </h1>
 
               <p className="text-muted-foreground mb-8">
-                By <span className="text-parchment">{entry.author}</span>
+                By <span className="text-foreground">{entry.author}</span>
               </p>
             </motion.div>
           </div>
@@ -130,7 +129,7 @@ const JournalDetail = ({ entry }: { entry: JournalEntry }) => {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="max-w-3xl mx-auto"
           >
-            <div className="font-sans text-body-lg text-parchment/85 leading-relaxed space-y-6">
+            <div className="font-sans text-body-lg text-foreground/85 leading-relaxed space-y-6">
               {(entry.content || entry.excerpt).split("\n\n").map((paragraph, i) => {
                 if (paragraph.startsWith("**") && paragraph.endsWith("**")) {
                   return (
@@ -145,7 +144,7 @@ const JournalDetail = ({ entry }: { entry: JournalEntry }) => {
               })}
             </div>
 
-            <div className="mt-16 pt-8 border-t border-parchment/10 flex flex-col sm:flex-row gap-4 justify-center text-center">
+            <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row gap-4 justify-center text-center">
               <Link to="/library" className="btn-bloom">
                 More Stories
               </Link>
@@ -177,16 +176,15 @@ const Library = () => {
   return (
     <>
       <SEO
-        title="The Library - Ethiopian Scent Memoirs"
-        description="Stories written in Ethiopian aromatic heritage. From buna ceremonies to Meskel bonfires, each entry is a testament to the power of scent."
-        keywords="Ethiopian fragrance, scent memories, frankincense stories, buna ceremony, Meskel"
+        title="Stories - Scent Stories & Guides"
+        description="Tips, guides, and real stories about finding your perfect fragrance. Helpful advice in plain language."
+        keywords="perfume guide, fragrance tips, how to buy perfume, scent stories"
       />
-      <main className="min-h-screen bg-ink">
-        <div className="vignette" />
+      <main className="min-h-screen bg-background">
         <Navigation />
 
         {/* Hero */}
-        <section className="pt-40 pb-20 px-6">
+        <section className="pt-[120px] pb-20 px-6">
           <div className="max-w-7xl mx-auto text-center">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -194,16 +192,16 @@ const Library = () => {
               transition={{ duration: 0.6 }}
               className="text-caption text-gold uppercase tracking-widest mb-4"
             >
-              The Library
+              Our Stories
             </motion.p>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="font-serif text-display-lg text-parchment mb-6"
+              className="font-serif text-display-lg text-foreground mb-6"
             >
-              Scent Memoirs
+              Scent Stories
             </motion.h1>
 
             <motion.p
@@ -212,9 +210,8 @@ const Library = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
             >
-              Stories written in Ethiopian aromatic heritage. From buna ceremonies 
-              to Lalibela dawn prayers — how the scents of the Horn of Africa capture 
-              moments and become inseparable from memory.
+              Tips, guides, and real stories about finding and wearing 
+              fragrances you'll love. No jargon, just helpful advice.
             </motion.p>
           </div>
         </section>
@@ -235,7 +232,7 @@ const Library = () => {
                   className={`px-6 py-2 text-sm uppercase tracking-wider transition-all duration-300 border rounded-sm ${
                     selectedCategory === category
                       ? "border-gold bg-gold/10 text-gold"
-                      : "border-parchment/20 text-parchment/60 hover:border-parchment/40 hover:text-parchment"
+                      : "border-border text-foreground/60 hover:border-border hover:text-foreground"
                   }`}
                 >
                   {category}
@@ -271,7 +268,7 @@ const Library = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="font-serif text-2xl text-parchment mb-4">
+              <h2 className="font-serif text-2xl text-foreground mb-4">
                 Share Your Scent Story
               </h2>
               <p className="text-muted-foreground mb-8">

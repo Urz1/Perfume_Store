@@ -9,9 +9,9 @@ interface SEOProps {
   canonicalUrl?: string;
 }
 
-const DEFAULT_TITLE = "Æther & Essence - Ethiopian Luxury Perfumery";
-const DEFAULT_DESCRIPTION = "Ethiopian aromatics distilled into contemporary perfumery. From the land of frankincense and myrrh — where scent is heritage, memory, and art.";
-const DEFAULT_KEYWORDS = "Ethiopian perfume, frankincense, myrrh, niche fragrance, Ethiopian aromatics, luxury perfume, Horn of Africa";
+const DEFAULT_TITLE = "Æther & Essence - Luxury Fragrances";
+const DEFAULT_DESCRIPTION = "Find your perfect fragrance. We curate the best perfumes from around the world   try samples, discover your signature scent, and shop with confidence.";
+const DEFAULT_KEYWORDS = "luxury perfume, niche fragrance, buy perfume online, fragrance samples, signature scent";
 
 export const SEO = ({
   title,

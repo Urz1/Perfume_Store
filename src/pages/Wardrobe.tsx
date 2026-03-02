@@ -14,12 +14,11 @@ const Wardrobe = () => {
   };
 
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -27,16 +26,16 @@ const Wardrobe = () => {
             transition={{ duration: 0.6 }}
             className="text-caption text-gold uppercase tracking-widest mb-4"
           >
-            Your Wardrobe
+            Account
           </motion.p>
           
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
-            Your Fragrance Collection
+            My Collection
           </motion.h1>
           
           <motion.p
@@ -45,9 +44,8 @@ const Wardrobe = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Build your personal fragrance wardrobe. Track your collection, 
-            tag scents for occasions, and receive reminders when your 
-            signature is running low.
+            Track your fragrances, manage orders, and get 
+            personalized recommendations based on your taste.
           </motion.p>
         </div>
       </section>
@@ -59,7 +57,7 @@ const Wardrobe = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="border border-parchment/10 rounded-sm p-16 text-center"
+            className="border border-border rounded-sm p-16 text-center"
           >
             <div className="w-24 h-24 mx-auto mb-8 rounded-full border border-gold/30 flex items-center justify-center">
               <motion.div
@@ -71,7 +69,7 @@ const Wardrobe = () => {
               </motion.div>
             </div>
             
-            <h2 className="font-serif text-2xl text-parchment mb-4">
+            <h2 className="font-serif text-2xl text-foreground mb-4">
               Your Wardrobe Awaits
             </h2>
             
@@ -93,13 +91,13 @@ const Wardrobe = () => {
       </section>
 
       {/* Features Preview */}
-      <section className="px-6 pb-32 bg-ink-light/50">
+      <section className="px-6 pb-32 bg-card/50">
         <div className="max-w-6xl mx-auto py-20">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="font-serif text-3xl text-parchment text-center mb-16"
+            className="font-serif text-3xl text-foreground text-center mb-16"
           >
             What You Can Do
           </motion.h2>
@@ -143,10 +141,10 @@ const Wardrobe = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="p-6 border border-parchment/10 rounded-sm"
+                className="p-6 border border-border rounded-sm"
               >
                 <span className="text-3xl mb-4 block">{feature.icon}</span>
-                <h3 className="font-serif text-lg text-parchment mb-2">{feature.title}</h3>
+                <h3 className="font-serif text-lg text-foreground mb-2">{feature.title}</h3>
                 <p className="text-sm text-muted-foreground">{feature.description}</p>
               </motion.div>
             ))}

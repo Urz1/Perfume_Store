@@ -8,37 +8,37 @@ import fragranceOud from "@/assets/fragrance-oud.jpg";
 
 const perfumers = [
   {
-    id: "tigist-bekele",
-    name: "Tigist Bekele",
-    title: "Master Perfumer & Founder",
-    house: "Bét Itan",
-    origin: "Addis Ababa, Ethiopia — trained in Grasse",
-    specialty: "Frankincense & Oud compositions rooted in Ethiopian church incense traditions",
-    quote: "My grandmother's qimam smoke taught me more about perfumery than any school in Grasse ever could.",
+    id: "sara-chen",
+    name: "Sara Chen",
+    title: "Head of Curation",
+    house: "Oriental & Oud Specialist",
+    origin: "10+ years in luxury fragrance",
+    specialty: "Finding bold, rich scents that make a lasting impression",
+    quote: "A great fragrance should make you feel something the moment you put it on.",
     image: fragranceNoir,
-    fragrances: ["Lalibela Noir", "Itan Qeddus"],
+    fragrances: ["Noir Absolu", "Velvet Smoke"],
   },
   {
-    id: "yared-desta",
-    name: "Yared Desta",
-    title: "Senior Perfumer",
-    house: "Gannat Adey",
-    origin: "Jimma, Ethiopia — trained in Florence",
-    specialty: "Floral & Fresh compositions inspired by the Ethiopian highlands",
-    quote: "The Adey Abeba blooms once a year. A perfumer's job is to make it bloom forever.",
+    id: "emma-laurent",
+    name: "Emma Laurent",
+    title: "Fragrance Consultant",
+    house: "Floral & Fresh Specialist",
+    origin: "8 years in niche perfumery",
+    specialty: "Helping people find light, everyday scents they'll actually wear",
+    quote: "The best perfume is the one you reach for without thinking.",
     image: fragranceBlanc,
-    fragrances: ["Adey Abeba", "Harar Morning"],
+    fragrances: ["Jasmine Soleil", "Citrus Garden"],
   },
   {
-    id: "meron-hailu",
-    name: "Meron Hailu",
-    title: "Master Perfumer",
-    house: "Maison Aksum",
-    origin: "Harar, Ethiopia — trained in New York",
-    specialty: "Woody & Oriental compositions blending Ethiopian spices with modern structure",
-    quote: "Every spice in Merkato has a story older than perfumery itself. I just translate.",
+    id: "james-addo",
+    name: "James Addo",
+    title: "Fragrance Consultant",
+    house: "Woody & Smoky Specialist",
+    origin: "12 years in luxury retail",
+    specialty: "Matching people with warm, complex scents for special occasions",
+    quote: "Don't overthink it. If it makes you smile, it's the right one.",
     image: fragranceOud,
-    fragrances: ["Timiz & Oud", "Axum Amber"],
+    fragrances: ["Tobacco & Leather", "Amber Nights"],
   },
 ];
 
@@ -58,7 +58,7 @@ const PerfumerCard = ({
       initial={{ opacity: 0, y: 60 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.2, duration: 0.8 }}
-      className="grid md:grid-cols-2 gap-12 items-center py-20 border-b border-parchment/10"
+      className="grid md:grid-cols-2 gap-12 items-center py-20 border-b border-border"
     >
       <div className={`${index % 2 === 1 ? "md:order-2" : ""}`}>
         <div className="aspect-[4/5] rounded-sm overflow-hidden">
@@ -74,20 +74,20 @@ const PerfumerCard = ({
         <p className="text-caption text-gold uppercase tracking-widest mb-2">
           {perfumer.house}
         </p>
-        <h2 className="font-serif text-display text-parchment mb-2">
+        <h2 className="font-serif text-display text-foreground mb-2">
           {perfumer.name}
         </h2>
         <p className="text-sm text-muted-foreground mb-6">
           {perfumer.title} • {perfumer.origin}
         </p>
         
-        <blockquote className="font-serif text-xl text-parchment/80 italic mb-8 pl-6 border-l-2 border-gold/30">
+        <blockquote className="font-serif text-xl text-foreground/80 italic mb-8 pl-6 border-l-2 border-gold/30">
           "{perfumer.quote}"
         </blockquote>
         
         <div className="mb-6">
           <p className="text-xs text-gold uppercase tracking-wider mb-2">Specialty</p>
-          <p className="text-parchment">{perfumer.specialty}</p>
+          <p className="text-foreground">{perfumer.specialty}</p>
         </div>
         
         <div>
@@ -96,7 +96,7 @@ const PerfumerCard = ({
             {perfumer.fragrances.map((fragrance) => (
               <span
                 key={fragrance}
-                className="px-3 py-1 text-sm border border-parchment/20 text-parchment/80 rounded-sm"
+                className="px-3 py-1 text-sm border border-border text-foreground/80 rounded-sm"
               >
                 {fragrance}
               </span>
@@ -110,12 +110,11 @@ const PerfumerCard = ({
 
 const Perfumers = () => {
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-12 px-6">
+      <section className="pt-[120px] pb-12 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -123,14 +122,14 @@ const Perfumers = () => {
             transition={{ duration: 0.6 }}
             className="text-caption text-gold uppercase tracking-widest mb-4"
           >
-            The Artisans
+            Meet the Team
           </motion.p>
           
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
             Our Perfumers
           </motion.h1>
@@ -141,8 +140,8 @@ const Perfumers = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Rooted in the ancient aromatic traditions of the Horn of Africa. Each master 
-            bridges Ethiopian heritage with contemporary perfumery — frankincense to flacon.
+            Real people who love fragrance and are here to help 
+            you find exactly what you're looking for.
           </motion.p>
         </div>
       </section>

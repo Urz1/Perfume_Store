@@ -5,154 +5,198 @@ import fragranceOud from "@/assets/fragrance-oud.jpg";
 
 export const journalEntries: JournalEntry[] = [
   {
-    id: "grandmothers-buna",
-    title: "My Grandmother's Buna Ceremony, Jimma 1996",
-    author: "Hiwot M.",
+    id: "moms-perfume",
+    title: "The Perfume My Mom Always Wore",
+    author: "Sara M.",
     excerpt:
-      "The jebena sat on coals in the corner. When she roasted the beans, the frankincense was already burning — two smokes becoming one, the sacred and the everyday indistinguishable...",
+      "Every time I smell vanilla and sandalwood, I'm ten years old again, getting ready for Sunday dinner at her house...",
     category: "Memory",
-    readTime: "8 min",
+    readTime: "5 min",
     image: fragranceNoir,
-    content: `The jebena sat on coals in the corner. When she roasted the beans, the frankincense was already burning — two smokes becoming one, the sacred and the everyday indistinguishable.
+    content: `Every time I smell vanilla and sandalwood, I'm ten years old again, getting ready for Sunday dinner at her house.
 
-My grandmother's buna ceremony was never hurried. She would wash the green beans three times, then set them in the menkeshkesh over the charcoal. As the beans cracked and darkened, she would wave the pan toward us — children cross-legged on the woven mat — so we could breathe in the first roast. "Smell it before you drink it," she would say. "The nose remembers longer than the tongue."
+My mom had this one perfume she wore every single day. I don't even know what brand it was   the label had faded off the bottle years ago. But she'd spray it on her wrists every morning without fail, and the whole hallway would smell like her for hours after she left.
 
-The itan was always burning alongside the coffee. Ethiopian frankincense — pale, milky tears from the Boswellia trees in Tigray — placed on a small clay burner. The two smokes would meet in the low-ceilinged room and create something that no perfumer has ever bottled: the scent of Ethiopian hospitality itself.
+When I was little, I used to sneak into her room and spray it on my stuffed animals so they'd smell like her when she was at work. She caught me once and just laughed. "You'll have your own scent one day," she said.
 
-She poured from the jebena in a thin, continuous stream — three rounds, each with its own name. Abol, the first and strongest. Tona, the second and gentlest. Baraka, the blessing. By the third pour, the room was thick with coffee and incense and the warmth of bodies pressed close together.
+She passed the bottle to me when I moved out for college. It was almost empty by then, but I couldn't bring myself to use the last few sprays. It sat on my dresser for years, this little glass reminder of home.
 
-When she passed, the jebena came to me. I couldn't use it for years. The day I finally roasted beans in her menkeshkesh, the smell was so precisely her — so impossibly present — that I sat on the kitchen floor and wept. Not from grief. From the sheer completeness of remembering.
+Last year I finally found something similar   warm vanilla, a touch of sandalwood, something soft and clean underneath. It's not exactly the same. Nothing ever is. But when I put it on in the morning, for just a second, I'm back in that hallway, ten years old, and everything is simple and good.
 
-I light frankincense every morning now beside my coffee. Some mornings, when the smoke and the roast meet in exactly the right way, I am seven years old in Jimma again, cross-legged on the mat, breathing in the first crack of the beans, her hand on my shoulder.`,
+That's what perfume does. It's not just a nice smell. It's a time machine.`,
   },
   {
-    id: "meskel-square",
-    title: "Meskel Night: The Smell of a Thousand Fires",
-    author: "Dawit T.",
+    id: "first-signature",
+    title: "How I Finally Found My Signature Scent",
+    author: "David K.",
     excerpt:
-      "The demera was taller than any of us. When the patriarch lit it with his torch, the eucalyptus crackled and a wall of smoke rolled over the crowd like a benediction...",
+      "I spent two years and probably 50 samples trying to find 'my' fragrance. Here's what I learned along the way...",
     category: "Memoir",
     readTime: "6 min",
     image: fragranceBlanc,
-    content: `The demera was taller than any of us. When the patriarch lit it with his torch, the eucalyptus crackled and a wall of smoke rolled over the crowd like a benediction.
+    content: `I spent two years and probably 50 samples trying to find "my" fragrance. Here's what I learned along the way.
 
-Meskel in Addis is not just seen. It is smelled. The days before the festival, you smell it coming — bundles of eucalyptus branches and yellow Adey Abeba daisies carried through the streets, the green wood already releasing its sharp, medicinal fragrance in the September sun.
+It started when a friend complimented some random hotel soap I'd used. "You smell amazing, what is that?" I had no idea. But it got me thinking   what if I actually chose how I smelled instead of leaving it to whatever body wash was on sale?
 
-The morning of Meskel, the air changes. Incense from every church in the city drifts through the neighborhoods. Families prepare food — the roasting berbere, the simmering butter infused with koseret and korarima. The entire city becomes a single aromatic composition with a million contributors.
+So I went to a department store and sprayed about fifteen things on those little paper strips. They all smelled good in the store. I bought one. Got home. Hated it.
 
-But the night itself — the lighting of the demera — is the crescendo. I was sixteen, pressed against the crowd in Meskel Square, when the bonfire caught. The eucalyptus went first, crackling and spitting, sending up a pillar of white smoke that the searchlights turned into something almost solid. Then the deeper wood caught, and the smoke thickened and warmed. The Adey Abeba woven into the pyre added a sweet, floral note — flowers being transformed into smoke, offerings becoming atmosphere.
+Turns out, fragrance on paper is completely different from fragrance on your skin. Your body chemistry changes everything. That was lesson one.
 
-I wore my father's coat that night, and for months afterward, every time I buried my face in the collar, I smelled Meskel: eucalyptus and woodsmoke and the faint sweetness of burnt flowers. When the smell finally faded, I felt like I'd lost something I couldn't name.
+Lesson two came after I bought three more bottles based on internet recommendations. They were all highly rated, all "crowd pleasers." And they were all... fine. Just fine. Nothing special. They smelled like a nice person. I wanted to smell like ME.
 
-I've worn Itan Qeddus since it launched. It doesn't smell exactly like Meskel. Nothing could. But there's a moment in the first hour, when the frankincense and the berbere pepper meet, that takes me back to that square, that fire, that coat. Three seconds of perfect recall. That's enough.`,
+The breakthrough happened when I stopped thinking about what smells "good" and started thinking about what makes me feel something. I realized I kept going back to warm, slightly smoky scents   the kind that remind me of campfires and old books and late-night conversations.
+
+Once I knew that, finding my fragrance took about ten minutes. Tobacco, a little leather, some warmth underneath. The first time I wore it, three people asked what it was. Not because it was loud   because it was right.
+
+My advice? Don't buy based on reviews. Get samples. Wear them for a full day. Pay attention to how they make you FEEL, not just how they smell. Your nose knows.`,
   },
   {
-    id: "art-of-itan",
-    title: "The Art of Itan: Ethiopia's Living Incense Tradition",
-    author: "House Perfumer",
+    id: "beginners-guide",
+    title: "A Simple Guide to Buying Perfume",
+    author: "Our Team",
     excerpt:
-      "Long before the French codified perfumery, Ethiopian women were blending resins and herbs into qimam — a personal fragrance ritual older than any maison...",
+      "New to fragrance? Here's everything you need to know in plain English   no jargon, no pretentiousness, just helpful tips...",
     category: "Guide",
-    readTime: "12 min",
+    readTime: "8 min",
     image: fragranceOud,
-    content: `Long before the French codified perfumery, Ethiopian women were blending resins and herbs into qimam — a personal fragrance ritual older than any maison.
+    content: `New to fragrance? Here's everything you need to know in plain English   no jargon, no pretentiousness, just helpful tips.
 
-Ethiopia sits at the crossroads of the world's oldest aromatic trade. The frankincense and myrrh that scented the temples of Egypt and the churches of Byzantium came from the Horn of Africa — from Tigray, from the Ogaden, from the lowlands where Boswellia and Commiphora trees have grown for millennia. When the Queen of Sheba visited Solomon, the gifts she carried were the aromatic treasures of her land.
+**What Do the Labels Mean?**
 
-**The Qimam Tradition**
+You'll see terms like Eau de Toilette (EDT) and Eau de Parfum (EDP) on bottles. The simple version: EDP is stronger and lasts longer. EDT is lighter and fades faster. For most people, EDP is the better value because you use less and it sticks around all day.
 
-Ethiopian women have practiced qimam — a full-body smoke bath — for centuries. The ritual involves burning a blend of resins, woods, and herbs on charcoal inside a small clay burner, then sitting over the smoke draped in a light garment. The smoke permeates the skin and hair, creating a fragrance that lasts for days. Each woman's blend is personal, passed from mother to daughter, adjusted for season and occasion.
+**How to Test a Fragrance**
 
-Common qimam ingredients include itan (frankincense), myrrh, sandalwood chips, koseret leaves, and dried orange peel. The specific proportions are closely guarded — a woman's blend is as personal as her signature.
+Don't just spray it on a paper strip and decide. Spray it on your wrist, don't rub it in, and wait at least 30 minutes. Fragrance changes as it dries   the first blast is different from what it smells like an hour later. The "later" version is what people will actually smell on you.
 
-**The Buna Connection**
+**How Many Sprays?**
 
-The Ethiopian coffee ceremony is itself an aromatic ritual. The frankincense burned alongside the roasting coffee is not decorative — it's foundational. The two smokes create a composite scent that signals welcome, community, and the sacred pause in the day's labor.
+Two to four is usually perfect. One on each wrist, maybe one on your neck. You want people to notice when they're close, not when they walk into the room. Less is more.
 
-**Building on Tradition**
+**How to Make It Last**
 
-At Æther & Essence, we approach Ethiopian aromatics with the reverence they deserve. Our Bét Itan collection draws directly from the incense traditions of the Ethiopian Orthodox Church, where specific blends of frankincense and myrrh have been burned in identical proportions for over a thousand years.
+Spray on moisturized skin   dry skin eats fragrance. After a shower is ideal. Avoid rubbing your wrists together (it breaks down the scent). And store your bottles away from sunlight and heat.
 
-Our recommended ritual: apply Lalibela Noir to pulse points, then layer with a touch of Harar Morning on the wrists. The frankincense base of one meets the coffee blossom of the other, creating a modern echo of the buna ceremony — two Ethiopian aromatics in conversation, ancient and contemporary at once.`,
+**Do I Need a "Collection"?**
+
+Not at all. One great fragrance is better than ten okay ones. But if you want variety, having a lighter one for daytime and a richer one for evenings is a nice starting point.
+
+**How to Shop Smart**
+
+Always get samples first. Most good perfume stores (like us!) offer sample sets so you can try before you commit. Wear each sample for a full day before deciding. What smells amazing at 9am might annoy you by 3pm   or the other way around.
+
+The bottom line: trust your nose, take your time, and don't let anyone tell you what you "should" like. If it makes you feel good, it's the right one.`,
   },
   {
-    id: "merkato-memory",
-    title: "Lost in Merkato: Following My Nose Through Addis",
-    author: "Sara B.",
+    id: "date-night",
+    title: "5 Best Fragrances for Date Night",
+    author: "Our Team",
     excerpt:
-      "Africa's largest open-air market is not navigated by map. You follow the spices. Turn left at berbere, right at cardamom, straight through the leather...",
-    category: "Travel",
+      "You've got the outfit, the reservation, and the confidence. Here are 5 fragrances that'll seal the deal...",
+    category: "Guide",
+    readTime: "4 min",
+    image: fragranceNoir,
+    content: `You've got the outfit, the reservation, and the confidence. Here are 5 fragrances that'll seal the deal.
+
+**1. Something Warm and Inviting**
+
+Go with amber or vanilla-based scents. They're universally attractive and give off a warm, approachable vibe. Amber Nights from our collection is perfect for this   cozy without being overwhelming.
+
+**2. A Touch of Mystery**
+
+Oud-based fragrances add depth and intrigue. They're not for everyone, but if you can pull it off, you'll be unforgettable. Noir Absolu strikes the right balance   bold but not aggressive.
+
+**3. Fresh and Clean**
+
+Sometimes the best move is smelling like you just stepped out of the shower. Citrus and white musk scents say "I've got my life together" without trying too hard. Citrus Garden is your pick here.
+
+**4. Floral but Not Overpowering**
+
+Jasmine and rose-based scents are romantic without being cheesy. Look for something that mixes florals with a woody or musky base so it doesn't come off too sweet. Jasmine Soleil nails this.
+
+**5. The "Ask Me What I'm Wearing" Scent**
+
+Every once in a while you want something unique enough that people literally stop and ask about it. Smoky, spicy, or unusual combinations work great here. Velvet Smoke is exactly that kind of conversation starter.
+
+**Pro tip:** Apply 30 minutes before you leave. By the time you meet your date, the fragrance will have settled into the good stuff   the warm, skin-close notes that make someone want to lean in closer.`,
+  },
+  {
+    id: "last-longer",
+    title: "How to Make Your Perfume Last All Day",
+    author: "Our Team",
+    excerpt:
+      "Tired of your fragrance fading by lunch? These simple tricks will keep you smelling great from morning to night...",
+    category: "Guide",
     readTime: "5 min",
     image: fragranceBlanc,
-    content: `Africa's largest open-air market is not navigated by map. You follow the spices. Turn left at berbere, right at cardamom, straight through the leather.
+    content: `Tired of your fragrance fading by lunch? These simple tricks will keep you smelling great from morning to night.
 
-I arrived in Addis Ababa on a Tuesday, jet-lagged and disoriented. My guide said we'd start with Merkato. "You won't understand Ethiopia until you smell it," he said. He was right.
+**1. Moisturize First**
 
-Merkato hits you before you see it. The spice section announces itself from two blocks away — a wave of berbere so thick you can almost see the red in the air. Ground chili, fenugreek, korarima, bishop's weed, black cumin — each stall a different ratio, each merchant's blend a signature.
+This is the single biggest difference-maker. Dry skin doesn't hold fragrance well. Apply an unscented lotion or body oil to your pulse points before spraying. The moisture gives the fragrance something to cling to.
 
-We turned into the incense alley — narrow passages lined with sacks of frankincense tears, loose myrrh, sandalwood chips, and blends wrapped in paper with handwritten labels. An old woman pressed a piece of frankincense into my palm and lit a coal so I could smell it. "Tigray," she said, pointing to the pale, almost translucent resin. "The best." The smoke was clean, citrusy, nothing like the heavy church incense I'd expected. It smelled like light trapped in tree sap.
+**2. Spray on Warm Spots**
 
-The leather section was another world — raw hides, tanned goatskin, the sharp mineral tang of the tanning process giving way to the warm, lived-in smell of finished leather. Merchants sat cross-legged, stitching bags and shoes, the leather softening in their hands.
+Your wrists, neck, behind your ears, and inside your elbows are all pulse points   places where your body generates heat. Heat helps fragrance project and last longer. Skip spraying on clothes when you can.
 
-By afternoon, my clothes carried Merkato with them: berbere in my hair, frankincense in the fibers of my jacket, leather on my bag strap. I showered that evening and the scent lingered on my skin. In the morning, I went back.
+**3. Don't Rub Your Wrists Together**
 
-I've visited Merkato seven times now. Each visit I discover a new scent corridor. Last time, I found a woman selling koseret — the Ethiopian herb that smells like oregano crossed with lavender. She told me her grandmother used it in qimam blends. I bought a kilo and brought it home. It sits in my closet now, and every time I open the door, I'm back in that narrow alley, the afternoon sun slanting through corrugated roofing, the old woman's smile, the coal glowing in her hand.`,
+Everyone does it, but it actually breaks down the fragrance molecules and makes it fade faster. Just spray and let it dry naturally.
+
+**4. Layer Your Scents**
+
+Use a matching shower gel or body lotion if available. If not, an unscented moisturizer works fine as a base. The idea is to build layers that last.
+
+**5. Store It Right**
+
+Heat, light, and humidity are perfume killers. Keep your bottles in a cool, dark place   your bedroom drawer is great, your bathroom shelf is not.
+
+**6. Choose the Right Concentration**
+
+If longevity matters to you, go for Eau de Parfum (EDP) over Eau de Toilette (EDT). EDP has a higher concentration of fragrance oils, so it naturally lasts longer.
+
+**7. Touch Up Smart**
+
+Carry a small travel spray for mid-day touch-ups. One spray on your wrist is all you need. You don't have to reapply the full routine.
+
+Follow these tips and you'll easily get 8+ hours of wear from most quality fragrances.`,
   },
   {
-    id: "frankincense-science",
-    title: "The Chemistry of Ethiopian Frankincense",
-    author: "Dr. Yohannes A.",
+    id: "scent-personality",
+    title: "What Your Fragrance Choice Says About You",
+    author: "Our Team",
     excerpt:
-      "Boswellia papyrifera — Ethiopia's native frankincense tree — produces a resin chemically distinct from its Arabian and Indian cousins. Its higher concentration of incensole gives it that signature luminous quality...",
-    category: "Science",
-    readTime: "10 min",
-    image: fragranceNoir,
-    content: `Boswellia papyrifera — Ethiopia's native frankincense tree — produces a resin chemically distinct from its Arabian and Indian cousins. Its higher concentration of incensole gives it that signature luminous quality.
-
-**The Boswellia Difference**
-
-Ethiopia is home to two of the most important frankincense-producing species: Boswellia papyrifera, which grows in the dry forests of Tigray and Amhara, and Boswellia rivae, found in the southeastern lowlands. Between them, Ethiopia produces over 70% of the world's commercial frankincense.
-
-The chemical profile of Ethiopian frankincense is distinctive. Boswellia papyrifera resin contains higher concentrations of incensole and incensole acetate — the compounds responsible for the "bright" or "citrusy" quality that distinguishes Ethiopian frankincense from the heavier, more balsamic Omani and Yemeni varieties.
-
-**Why Geography Matters**
-
-The same Boswellia species growing at different altitudes and in different soil compositions produces measurably different resin profiles. Frankincense harvested from the Tigray highlands at 1,800 meters has a cleaner, more ethereal profile than resin from the same species at 800 meters. Perfumers who work with Ethiopian frankincense know to specify not just species but region and altitude.
-
-**The Skin Interaction**
-
-Frankincense is one of the few natural aromatics that improves with skin contact. The boswellic acids in the resin react with the lipids in human skin to produce novel aromatic compounds that don't exist in the raw material. This is why frankincense-based fragrances often smell better on skin than on paper — the wearer's body chemistry completes the composition.
-
-**Sustainability**
-
-The ancient frankincense forests of Ethiopia are under threat. Over-tapping, fire, and cattle grazing have reduced the Boswellia papyrifera population significantly. At Æther & Essence, we source exclusively from sustainable harvesting cooperatives in Tigray that follow traditional tapping cycles — allowing trees to rest for two years between harvests — ensuring that these aromatic treasures endure for generations.
-
-**In the Bottle**
-
-Our Bét Itan collection is built around Tigray frankincense sourced at 1,600 meters. Lalibela Noir uses the resin in its heart notes alongside oud, where its citrusy brightness provides lift against the darker woods. Itan Qeddus features it as the dominant base note — the fullest expression of Ethiopian frankincense in our collection.`,
-  },
-  {
-    id: "lalibela-dawn",
-    title: "What Lalibela Smells Like Before Sunrise",
-    author: "Kebede W.",
-    excerpt:
-      "The priests begin burning incense at 4 AM. By the time the first light touches the rock, the air inside the church is so thick with myrrh that you taste it...",
-    category: "Memory",
-    readTime: "7 min",
+      "Fresh and citrusy? Dark and smoky? Your perfume preference might reveal more about your personality than you think...",
+    category: "Guide",
+    readTime: "4 min",
     image: fragranceOud,
-    content: `The priests begin burning incense at 4 AM. By the time the first light touches the rock, the air inside the church is so thick with myrrh that you taste it.
+    content: `Fresh and citrusy? Dark and smoky? Your perfume preference might reveal more about your personality than you think.
 
-I went to Lalibela for the first time at twenty-five, during Genna — Ethiopian Christmas. The pilgrims had been walking for days, some for weeks. They arrived wrapped in white netela shawls, their feet bare on the cold stone, and they descended into the churches that King Lalibela carved from living rock eight centuries ago.
+**Fresh & Citrus Lovers**
 
-Bet Medhane Alem — the largest monolithic church in the world — is not entered. It is descended into. You walk down a narrow trench cut into the rose-colored tuff, the walls rising around you, and the temperature drops, and the sound changes, and then the smell arrives: frankincense and myrrh and beeswax, so concentrated that your eyes water.
+You're energetic, optimistic, and probably a morning person. You like things clean and uncomplicated. People see you as approachable and easy to be around. You're the friend who always shows up on time.
 
-The priests swing censers on long chains. The incense smoke is not decorative here — it is architectural. It fills the carved spaces the way light fills a cathedral, giving form to the air itself. In the candlelight, you can see the smoke as solid layers, stratified like geological time.
+**Floral Fans**
 
-I sat in a corner of Bet Giyorgis — the cross-shaped church, the most photographed, the most perfect — and breathed. The myrrh was ancient, resinous, almost bitter. The frankincense was brighter, lifting the heaviness. And underneath both, the smell of the rock itself — mineral, cool, the compressed memory of volcanic earth from millions of years ago.
+You appreciate beauty in the details. You're probably romantic but not in a cheesy way   more like you notice the little things that make life nice. You might have strong opinions about coffee.
 
-When I emerged at dawn, the highland air hit my face and I realized I could still taste the incense. My white shawl carried it for weeks. I folded it carefully and placed it in a cedar box. Sometimes, late at night, I open the box and hold the fabric to my face. The incense is nearly gone now — it's been seven years — but there is still a ghost of it in the weave. The faintest echo of Bet Giyorgis at 4 AM, the chains swinging, the smoke rising, the rock holding everything.
+**Woody & Earthy Types**
 
-I named my first fragrance after that morning. It was the only honest thing to do.`,
+You're grounded and reliable. People come to you for advice because you seem like you have it together (even when you don't). You probably own at least one really good leather jacket.
+
+**Oriental & Amber Lovers**
+
+You're warm, generous, and you know how to make people feel comfortable. You're the host who makes the best food and always has good music playing. Evenings are your time.
+
+**Smoky & Oud Fans**
+
+You're confident and a little mysterious. You don't follow trends   you set them. You probably have an interesting hobby that surprises people when they find out about it.
+
+**The Mixers**
+
+If you can't pick just one category, that's totally normal. Most people's taste evolves over time and changes with their mood. Having a couple of different fragrances for different occasions is perfectly fine.
+
+The real takeaway? There's no "right" choice. The best fragrance is the one that makes you feel like the best version of yourself.`,
   },
 ];
 
@@ -161,8 +205,6 @@ export const journalCategories = [
   "Memory",
   "Memoir",
   "Guide",
-  "Science",
-  "Travel",
 ];
 
 export const getJournalEntryById = (id: string): JournalEntry | undefined => {

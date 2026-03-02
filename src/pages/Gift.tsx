@@ -14,17 +14,17 @@ const giftOptions = [
     highlight: true,
   },
   {
-    title: "Discovery Coffret",
+    title: "Sample Set Gift",
     price: 60,
     description: "A curated selection of 5 samples, chosen by you or by our perfumers based on your description of the recipient.",
-    features: ["5 × 2ml samples", "Handwoven cotton presentation box", "Personal message card"],
+    features: ["5 × 2ml samples", "Beautiful presentation box", "Personal message card"],
     highlight: false,
   },
   {
     title: "Full Bottle Gift",
     price: "245+",
     description: "The ultimate gesture. Select any fragrance from our collection, presented in our signature gift packaging.",
-    features: ["Any full bottle", "Luxury gift wrap", "Ge'ez calligraphy card option"],
+    features: ["Any full bottle", "Luxury gift wrap", "Handwritten card option"],
     highlight: false,
   },
 ];
@@ -35,12 +35,11 @@ const Gift = () => {
   const { toast } = useToast();
 
   return (
-    <main className="min-h-screen bg-ink">
-      <div className="vignette" />
+    <main className="min-h-screen bg-background">
       <Navigation />
       
       {/* Hero */}
-      <section className="pt-40 pb-20 px-6">
+      <section className="pt-[120px] pb-20 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -48,16 +47,16 @@ const Gift = () => {
             transition={{ duration: 0.6 }}
             className="text-caption text-gold uppercase tracking-widest mb-4"
           >
-            The Gift
+            Gifts
           </motion.p>
           
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-serif text-display-lg text-parchment mb-6"
+            className="font-serif text-display-lg text-foreground mb-6"
           >
-            Gift Curation
+            Gift a Fragrance
           </motion.h1>
           
           <motion.p
@@ -66,8 +65,8 @@ const Gift = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-body-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            In Ethiopian tradition, gifting is an act of honor. We've designed our gifting 
-            experience to carry that weight — intimate, personal, and presented with ceremony.
+            Not sure what they'd like? We make it easy. Choose a gift option below 
+            and we'll take care of the rest   beautifully presented and personal.
           </motion.p>
         </div>
       </section>
@@ -85,7 +84,7 @@ const Gift = () => {
                 className={`p-8 rounded-sm border ${
                   option.highlight 
                     ? "border-gold bg-gold/5" 
-                    : "border-parchment/10"
+                    : "border-border"
                 }`}
               >
                 {option.highlight && (
@@ -93,7 +92,7 @@ const Gift = () => {
                     Most Personal
                   </span>
                 )}
-                <h3 className="font-serif text-xl text-parchment mb-2">{option.title}</h3>
+                <h3 className="font-serif text-xl text-foreground mb-2">{option.title}</h3>
                 <p className="font-serif text-2xl text-gold mb-4">
                   {typeof option.price === 'number' ? `$${option.price}` : `$${option.price}`}
                 </p>
@@ -101,7 +100,7 @@ const Gift = () => {
                 
                 <ul className="space-y-2 mb-8">
                   {option.features.map((feature) => (
-                    <li key={feature} className="text-sm text-parchment/80 flex items-center gap-2">
+                    <li key={feature} className="text-sm text-foreground/80 flex items-center gap-2">
                       <span className="text-gold">✓</span> {feature}
                     </li>
                   ))}
@@ -120,7 +119,7 @@ const Gift = () => {
       </section>
 
       {/* Personal Message */}
-      <section className="px-6 pb-32 bg-ink-light/50">
+      <section className="px-6 pb-32 bg-card/50">
         <div className="max-w-4xl mx-auto py-20">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -128,13 +127,13 @@ const Gift = () => {
             viewport={{ once: true }}
             className="text-center"
           >
-            <h2 className="font-serif text-2xl text-parchment mb-4">
+            <h2 className="font-serif text-2xl text-foreground mb-4">
               The Personal Touch
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
               Every gift includes the option of a wax-sealed card with a personal message. 
-              For an additional fee, we offer Ge'ez script calligraphy — your words rendered 
-              in Ethiopia's ancient alphabet by our in-house calligrapher.
+              For an additional fee, we offer handwritten calligraphy   your words 
+              beautifully written by our in-house calligrapher.
             </p>
             <Link to="/contact" className="btn-gold">
               Inquire About Custom Options

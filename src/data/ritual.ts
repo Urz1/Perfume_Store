@@ -3,47 +3,40 @@ import type { RitualStep } from "@/types";
 export const ritualSteps: RitualStep[] = [
   {
     number: "01",
-    title: "Curate Your Coffret",
-    description:
-      "Select five samples from our Ethiopian-inspired collection. Each one is an invitation to discover.",
+    title: "Pick Your Samples",
+    description: "Choose 5 fragrances you're curious about. Mix it up   try things you wouldn't normally pick.",
   },
   {
     number: "02",
-    title: "The Settling Period",
-    description:
-      "Like the buna ceremony's three pours, allow 14 days. Fragrance needs time to reveal its truth on your skin.",
+    title: "Try Them Out",
+    description: "Wear each one for a full day. Give your skin time to react   first impressions aren't everything.",
   },
   {
     number: "03",
-    title: "Commit with Credit",
-    description:
-      "When you find your signature, sample credits apply to your full bottle purchase.",
+    title: "Get Credit",
+    description: "Found your favorite? The cost of your sample set goes toward the full bottle.",
   },
 ];
 
 export const sampleRitualSteps: RitualStep[] = [
   {
     number: "01",
-    title: "Select Your Five",
-    description:
-      "Choose five samples that intrigue you. We encourage variety — let curiosity guide you.",
+    title: "Pick 5 Samples",
+    description: "Choose any 5 fragrances. We recommend trying different styles.",
   },
   {
     number: "02",
-    title: "The Arrival",
-    description:
-      "Your coffret arrives wrapped in handwoven Ethiopian cotton. Allow 24 hours for the vials to rest after travel.",
+    title: "We Ship Them",
+    description: "Your sample set arrives beautifully packaged. Give the vials a day to settle after shipping.",
   },
   {
     number: "03",
-    title: "The Settling",
-    description:
-      "Wear each sample for a full day. Skin chemistry needs time — 14 days to know the truth.",
+    title: "Wear & Compare",
+    description: "Try each one for a full day. See how it changes on your skin over time.",
   },
   {
     number: "04",
-    title: "The Commitment",
-    description:
-      "When you find your signature, your sample credit applies to the full bottle purchase.",
+    title: "Buy with Credit",
+    description: "Ready to commit? Your sample cost applies toward the full bottle.",
   },
 ];

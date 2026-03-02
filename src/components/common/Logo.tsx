@@ -1,11 +1,4 @@
-/**
- * Brand mark inspired by Ethiopian meskel (cross) lattice patterns
- * and the ancient frankincense & myrrh aromatic trade of the Horn of Africa.
- *
- * The interlaced diamond lattice references Ethiopian processional crosses,
- * while the central drop symbolizes distilled essence — connecting Ethiopia's
- * aromatic heritage to contemporary perfumery.
- */
+/** Brand mark   interlaced diamond lattice with a central essence drop. */
 
 interface LogoMarkProps {
   size?: number;
@@ -37,7 +30,7 @@ export const LogoMark = ({ size = 40, className = "" }: LogoMarkProps) => (
       strokeWidth="1.5"
       strokeLinejoin="round"
     />
-    {/* Cross arms connecting diamonds (Ethiopian lattice) */}
+    {/* Cross arms connecting diamonds */}
     <line x1="32" y1="5" x2="32" y2="17" stroke="currentColor" strokeWidth="1.5" />
     <line x1="59" y1="32" x2="47" y2="32" stroke="currentColor" strokeWidth="1.5" />
     <line x1="32" y1="59" x2="32" y2="47" stroke="currentColor" strokeWidth="1.5" />
@@ -47,7 +40,7 @@ export const LogoMark = ({ size = 40, className = "" }: LogoMarkProps) => (
     <line x1="45.5" y1="18.5" x2="40" y2="24" stroke="currentColor" strokeWidth="1" opacity="0.6" />
     <line x1="45.5" y1="45.5" x2="40" y2="40" stroke="currentColor" strokeWidth="1" opacity="0.6" />
     <line x1="18.5" y1="45.5" x2="24" y2="40" stroke="currentColor" strokeWidth="1" opacity="0.6" />
-    {/* Cardinal point ornaments (traditional Ethiopian cross terminals) */}
+    {/* Cardinal point ornaments */}
     <circle cx="32" cy="5" r="2" fill="currentColor" />
     <circle cx="59" cy="32" r="2" fill="currentColor" />
     <circle cx="32" cy="59" r="2" fill="currentColor" />
@@ -83,9 +76,9 @@ export const Logo = ({
   <span className={`inline-flex items-center gap-3 ${className}`}>
     {showIcon && <LogoMark size={iconSize} className="text-gold" />}
     {showText && (
-      <span className={`font-serif text-2xl tracking-wide text-parchment ${textClassName}`}>
+      <span className={`font-serif text-2xl tracking-wide text-foreground ${textClassName}`}>
         <span className="text-gradient-gold">Æther</span>
-        <span className="text-parchment/60 font-light ml-1">& Essence</span>
+        <span className="text-foreground/60 font-light ml-1">& Essence</span>
       </span>
     )}
   </span>
