@@ -200,7 +200,7 @@
   .btn-gold {
     @apply px-8 py-3.5 rounded-md font-medium;
     background: linear-gradient(135deg, hsl(var(--liquid-gold)) 0%, hsl(var(--saffron)) 100%);
-    color: #1a1510;
+    color: #fff;
     font-family: var(--font-sans);
     font-size: 0.9375rem;
     letter-spacing: 0.05em;

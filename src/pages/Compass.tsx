@@ -7,16 +7,26 @@ import { Link } from "react-router-dom";
 import { useCompass } from "@/contexts/CompassContext";
 import { fragrances } from "@/data/fragrances";
 import type { Fragrance } from "@/types";
+import {
+  Sofa,
+  Sun,
+  Moon,
+  Flower2,
+  CloudRain,
+  Sunset,
+  Flame,
+  Package,
+} from "lucide-react";
 
 const moods = [
-  { id: "cozy-evening", label: "Cozy Evening", description: "Warm blankets, candles, a hot drink in hand", icon: "🕯️", families: ["Oriental", "Smoky"] },
-  { id: "fresh-morning", label: "Fresh Morning", description: "Clean air, sunshine, that first cup of coffee", icon: "☀️", families: ["Fresh", "Floral"] },
-  { id: "night-out", label: "Night Out", description: "Dressed up, confident, ready to turn heads", icon: "🌙", families: ["Oriental", "Woody"] },
-  { id: "garden-walk", label: "Garden Walk", description: "Flowers, sunshine, a lazy afternoon", icon: "🌸", families: ["Floral", "Fresh"] },
-  { id: "rainy-day", label: "Rainy Day", description: "Warm sweater, a good book, rain on the window", icon: "🌧️", families: ["Woody", "Fresh"] },
-  { id: "beach-sunset", label: "Beach Sunset", description: "Salt air, warm skin, total relaxation", icon: "🏖️", families: ["Fresh", "Floral"] },
-  { id: "winter-fire", label: "By the Fire", description: "Smoky warmth, spiced drinks, good company", icon: "🔥", families: ["Smoky", "Oriental"] },
-  { id: "spice-market", label: "Spice Market", description: "Exotic spices, warm leather, something exciting", icon: "🧂", families: ["Oriental", "Woody"] },
+  { id: "cozy-evening", label: "Cozy Evening", description: "Warm blankets, candles, a hot drink in hand", icon: Sofa, families: ["Oriental", "Smoky"] },
+  { id: "fresh-morning", label: "Fresh Morning", description: "Clean air, sunshine, that first cup of coffee", icon: Sun, families: ["Fresh", "Floral"] },
+  { id: "night-out", label: "Night Out", description: "Dressed up, confident, ready to turn heads", icon: Moon, families: ["Oriental", "Woody"] },
+  { id: "garden-walk", label: "Garden Walk", description: "Flowers, sunshine, a lazy afternoon", icon: Flower2, families: ["Floral", "Fresh"] },
+  { id: "rainy-day", label: "Rainy Day", description: "Warm sweater, a good book, rain on the window", icon: CloudRain, families: ["Woody", "Fresh"] },
+  { id: "beach-sunset", label: "Beach Sunset", description: "Salt air, warm skin, total relaxation", icon: Sunset, families: ["Fresh", "Floral"] },
+  { id: "winter-fire", label: "By the Fire", description: "Smoky warmth, spiced drinks, good company", icon: Flame, families: ["Smoky", "Oriental"] },
+  { id: "spice-market", label: "Spice Market", description: "Exotic spices, warm leather, something exciting", icon: Package, families: ["Oriental", "Woody"] },
 ];
 
 const seasons = [
@@ -176,7 +186,9 @@ const Compass = () => {
                   <p className="text-center text-muted-foreground mb-12">Pick up to two</p>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                    {moods.map((mood) => (
+                    {moods.map((mood) => {
+                      const Icon = mood.icon;
+                      return (
                       <button
                         key={mood.id}
                         onClick={() => toggleMood(mood.id)}
@@ -186,7 +198,9 @@ const Compass = () => {
                             : "border-border hover:border-border bg-card/50"
                         }`}
                       >
-                        <span className="text-3xl mb-4 block">{mood.icon}</span>
+                        <span className="mb-4 flex text-gold/80 group-hover:text-gold transition-colors">
+                          <Icon className="w-8 h-8" />
+                        </span>
                         <h4 className={`font-serif text-lg mb-2 transition-colors duration-300 ${
                           selectedMoods.includes(mood.id) ? "text-gold" : "text-foreground group-hover:text-gold"
                         }`}>
@@ -203,7 +217,8 @@ const Compass = () => {
                           />
                         )}
                       </button>
-                    ))}
+                    );
+                    })}
                   </div>
                 </motion.div>
               )}

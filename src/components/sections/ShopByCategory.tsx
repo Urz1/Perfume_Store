@@ -9,35 +9,40 @@ const categories = [
     description: "Warm, spicy, and seductive",
     icon: Sparkles,
     href: "/atelier?family=oriental",
-    color: "from-amber-500/10 to-orange-500/5",
+    iconBg: "bg-amber-100 dark:bg-amber-500/20",
+    iconColor: "text-amber-700 dark:text-amber-400",
   },
   {
     name: "Floral",
     description: "Elegant, romantic, and timeless",
     icon: Flower2,
     href: "/atelier?family=floral",
-    color: "from-pink-500/10 to-rose-500/5",
+    iconBg: "bg-rose-100 dark:bg-rose-500/20",
+    iconColor: "text-rose-700 dark:text-rose-400",
   },
   {
     name: "Woody",
     description: "Grounded, confident, and refined",
     icon: TreePine,
     href: "/atelier?family=woody",
-    color: "from-emerald-500/10 to-green-500/5",
+    iconBg: "bg-emerald-100 dark:bg-emerald-500/20",
+    iconColor: "text-emerald-800 dark:text-emerald-400",
   },
   {
     name: "Smoky",
     description: "Bold, mysterious, and unforgettable",
     icon: Flame,
     href: "/atelier?family=smoky",
-    color: "from-slate-500/10 to-gray-500/5",
+    iconBg: "bg-stone-200 dark:bg-stone-500/20",
+    iconColor: "text-stone-700 dark:text-stone-300",
   },
   {
     name: "Fresh",
     description: "Clean, bright, and energizing",
     icon: Droplets,
     href: "/atelier?family=fresh",
-    color: "from-sky-500/10 to-cyan-500/5",
+    iconBg: "bg-sky-100 dark:bg-sky-500/20",
+    iconColor: "text-sky-700 dark:text-sky-400",
   },
 ];
 
@@ -77,15 +82,17 @@ export const ShopByCategory = () => {
             >
               <Link
                 to={cat.href}
-                className="group block p-6 rounded-xl border border-border bg-card hover:border-gold/40 hover:shadow-lg transition-all duration-300 text-center"
+                className="group flex flex-col h-full min-h-[180px] p-6 rounded-xl border border-amber-200/60 dark:border-border bg-amber-50/50 dark:bg-card hover:border-gold/50 hover:bg-amber-50 dark:hover:bg-card hover:shadow-md transition-all duration-300 text-center"
               >
-                <div className={`w-14 h-14 mx-auto mb-4 rounded-full bg-gradient-to-br ${cat.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                  <cat.icon className="w-6 h-6 text-foreground/70 group-hover:text-gold transition-colors" />
+                <div className={`shrink-0 w-14 h-14 mx-auto mb-4 rounded-full ${cat.iconBg} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                  <cat.icon className={`w-6 h-6 ${cat.iconColor} group-hover:text-gold transition-colors`} />
                 </div>
-                <h3 className="font-serif text-lg text-foreground group-hover:text-gold transition-colors mb-1">
+                <h3 className="font-serif text-lg text-foreground group-hover:text-gold transition-colors mb-2 shrink-0">
                   {cat.name}
                 </h3>
-                <p className="text-xs text-muted-foreground">{cat.description}</p>
+                <p className="text-sm text-amber-900/70 dark:text-muted-foreground line-clamp-2 min-h-[2.5rem] flex items-center justify-center">
+                  {cat.description}
+                </p>
               </Link>
             </motion.div>
           ))}
